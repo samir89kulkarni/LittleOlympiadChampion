@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "Q0001",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is 2 + 1?",
+    "options": [
+      "1",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add 2 and 1: the total is 3."
+  },
+  {
+    "id": "Q0002",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is 4 + 7?",
+    "options": [
+      "11",
+      "9",
+      "14",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add 4 and 7: the total is 11."
+  },
+  {
+    "id": "Q0003",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is 6 + 4?",
+    "options": [
+      "13",
+      "11",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Add 6 and 4: the total is 10."
+  },
+  {
+    "id": "Q0004",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is 8 + 1?",
+    "options": [
+      "10",
+      "7",
+      "12",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add 8 and 1: the total is 9."
+  },
+  {
+    "id": "Q0005",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What is 10 + 7?",
+    "options": [
+      "15",
+      "17",
+      "20",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Add 10 and 7: the total is 17."
+  },
+  {
+    "id": "Q0006",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What is 13 + 7?",
+    "options": [
+      "23",
+      "21",
+      "20",
+      "18"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Add 13 and 7: the total is 20."
+  },
+  {
+    "id": "Q0007",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What is 15 + 4?",
+    "options": [
+      "19",
+      "20",
+      "17",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add 15 and 4: the total is 19."
+  },
+  {
+    "id": "Q0008",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What is 17 + 1?",
+    "options": [
+      "18",
+      "21",
+      "16",
+      "19"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add 17 and 1: the total is 18."
+  },
+  {
+    "id": "Q0009",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What is 19 + 7?",
+    "options": [
+      "29",
+      "27",
+      "24",
+      "26"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add 19 and 7: the total is 26."
+  },
+  {
+    "id": "Q0010",
+    "subject": "Maths",
+    "topic": "Addition",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What is 21 + 4?",
+    "options": [
+      "28",
+      "26",
+      "25",
+      "23"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Add 21 and 4: the total is 25."
+  },
+  {
+    "id": "Q0011",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 15 - 1?",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Take 1 away from 15. The answer is 14."
+  },
+  {
+    "id": "Q0012",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 17 - 5?",
+    "options": [
+      "12",
+      "14",
+      "11",
+      "13"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take 5 away from 17. The answer is 12."
+  },
+  {
+    "id": "Q0013",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 19 - 9?",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Take 9 away from 19. The answer is 10."
+  },
+  {
+    "id": "Q0014",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 21 - 4?",
+    "options": [
+      "19",
+      "16",
+      "17",
+      "18"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Take 4 away from 21. The answer is 17."
+  },
+  {
+    "id": "Q0015",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 23 - 8?",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "17"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take 8 away from 23. The answer is 15."
+  },
+  {
+    "id": "Q0016",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 26 - 5?",
+    "options": [
+      "21",
+      "23",
+      "20",
+      "22"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take 5 away from 26. The answer is 21."
+  },
+  {
+    "id": "Q0017",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 28 - 9?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "19"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Take 9 away from 28. The answer is 19."
+  },
+  {
+    "id": "Q0018",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 30 - 4?",
+    "options": [
+      "28",
+      "26",
+      "25",
+      "27"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Take 4 away from 30. The answer is 26."
+  },
+  {
+    "id": "Q0019",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 32 - 8?",
+    "options": [
+      "24",
+      "23",
+      "26",
+      "25"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take 8 away from 32. The answer is 24."
+  },
+  {
+    "id": "Q0020",
+    "subject": "Maths",
+    "topic": "Subtraction",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 34 - 3?",
+    "options": [
+      "31",
+      "33",
+      "32",
+      "30"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take 3 away from 34. The answer is 31."
+  },
+  {
+    "id": "Q0021",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number comes just after 10?",
+    "options": [
+      "9",
+      "13",
+      "12",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The number after 10 is 11."
+  },
+  {
+    "id": "Q0022",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number comes just after 14?",
+    "options": [
+      "13",
+      "17",
+      "16",
+      "15"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The number after 14 is 15."
+  },
+  {
+    "id": "Q0023",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number comes just after 18?",
+    "options": [
+      "21",
+      "17",
+      "20",
+      "19"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The number after 18 is 19."
+  },
+  {
+    "id": "Q0024",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number comes just after 22?",
+    "options": [
+      "21",
+      "25",
+      "23",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The number after 22 is 23."
+  },
+  {
+    "id": "Q0025",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number comes just after 26?",
+    "options": [
+      "27",
+      "29",
+      "25",
+      "28"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The number after 26 is 27."
+  },
+  {
+    "id": "Q0026",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number comes just after 32?",
+    "options": [
+      "31",
+      "33",
+      "34",
+      "35"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The number after 32 is 33."
+  },
+  {
+    "id": "Q0027",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number comes just after 36?",
+    "options": [
+      "37",
+      "39",
+      "38",
+      "35"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The number after 36 is 37."
+  },
+  {
+    "id": "Q0028",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number comes just after 40?",
+    "options": [
+      "41",
+      "39",
+      "43",
+      "42"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The number after 40 is 41."
+  },
+  {
+    "id": "Q0029",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number comes just after 44?",
+    "options": [
+      "43",
+      "45",
+      "47",
+      "46"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The number after 44 is 45."
+  },
+  {
+    "id": "Q0030",
+    "subject": "Maths",
+    "topic": "Number Sense",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number comes just after 48?",
+    "options": [
+      "49",
+      "51",
+      "47",
+      "50"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The number after 48 is 49."
+  },
+  {
+    "id": "Q0031",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 11, how many tens are there?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "None of these"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tens digit in 11 is 1."
+  },
+  {
+    "id": "Q0032",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 15, how many tens are there?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tens digit in 15 is 1."
+  },
+  {
+    "id": "Q0033",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 19, how many tens are there?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The tens digit in 19 is 1."
+  },
+  {
+    "id": "Q0034",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 23, how many tens are there?",
+    "options": [
+      "2",
+      "3",
+      "None of these",
+      "0"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The tens digit in 23 is 2."
+  },
+  {
+    "id": "Q0035",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 27, how many tens are there?",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "7"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tens digit in 27 is 2."
+  },
+  {
+    "id": "Q0036",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 33, how many tens are there?",
+    "options": [
+      "4",
+      "0",
+      "None of these",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tens digit in 33 is 3."
+  },
+  {
+    "id": "Q0037",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 37, how many tens are there?",
+    "options": [
+      "4",
+      "7",
+      "0",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tens digit in 37 is 3."
+  },
+  {
+    "id": "Q0038",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 41, how many tens are there?",
+    "options": [
+      "5",
+      "1",
+      "0",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tens digit in 41 is 4."
+  },
+  {
+    "id": "Q0039",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 45, how many tens are there?",
+    "options": [
+      "None of these",
+      "0",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tens digit in 45 is 4."
+  },
+  {
+    "id": "Q0040",
+    "subject": "Maths",
+    "topic": "Place Value",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "In the number 49, how many tens are there?",
+    "options": [
+      "5",
+      "0",
+      "9",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The tens digit in 49 is 4."
+  },
+  {
+    "id": "Q0041",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many sides does a triangle have?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A triangle has 3 sides."
+  },
+  {
+    "id": "Q0042",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many sides does a rectangle have?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A rectangle has 4 sides."
+  },
+  {
+    "id": "Q0043",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A hexagon has 6 sides."
+  },
+  {
+    "id": "Q0044",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many sides does a square have?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A square has 4 sides."
+  },
+  {
+    "id": "Q0045",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "How many sides does a pentagon have?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A pentagon has 5 sides."
+  },
+  {
+    "id": "Q0046",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "How many sides does a square have?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A square has 4 sides."
+  },
+  {
+    "id": "Q0047",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "How many sides does a pentagon have?",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A pentagon has 5 sides."
+  },
+  {
+    "id": "Q0048",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "How many sides does a triangle have?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A triangle has 3 sides."
+  },
+  {
+    "id": "Q0049",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "How many sides does a rectangle have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A rectangle has 4 sides."
+  },
+  {
+    "id": "Q0050",
+    "subject": "Maths",
+    "topic": "Shapes",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A hexagon has 6 sides."
+  },
+  {
+    "id": "Q0051",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 1, 3, 5, 7, __?",
+    "options": [
+      "10",
+      "11",
+      "7",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The pattern adds 2 each time, so the next number is 9."
+  },
+  {
+    "id": "Q0052",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 3, 7, 11, 15, __?",
+    "options": [
+      "20",
+      "23",
+      "19",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The pattern adds 4 each time, so the next number is 19."
+  },
+  {
+    "id": "Q0053",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 5, 8, 11, 14, __?",
+    "options": [
+      "14",
+      "17",
+      "20",
+      "18"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The pattern adds 3 each time, so the next number is 17."
+  },
+  {
+    "id": "Q0054",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 7, 9, 11, 13, __?",
+    "options": [
+      "13",
+      "16",
+      "15",
+      "17"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The pattern adds 2 each time, so the next number is 15."
+  },
+  {
+    "id": "Q0055",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 1, 5, 9, 13, __?",
+    "options": [
+      "18",
+      "21",
+      "17",
+      "13"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The pattern adds 4 each time, so the next number is 17."
+  },
+  {
+    "id": "Q0056",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 4, 8, 12, 16, __?",
+    "options": [
+      "21",
+      "16",
+      "20",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The pattern adds 4 each time, so the next number is 20."
+  },
+  {
+    "id": "Q0057",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 6, 9, 12, 15, __?",
+    "options": [
+      "19",
+      "18",
+      "15",
+      "21"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The pattern adds 3 each time, so the next number is 18."
+  },
+  {
+    "id": "Q0058",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 8, 10, 12, 14, __?",
+    "options": [
+      "17",
+      "14",
+      "18",
+      "16"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The pattern adds 2 each time, so the next number is 16."
+  },
+  {
+    "id": "Q0059",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 2, 6, 10, 14, __?",
+    "options": [
+      "14",
+      "22",
+      "18",
+      "19"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The pattern adds 4 each time, so the next number is 18."
+  },
+  {
+    "id": "Q0060",
+    "subject": "Maths",
+    "topic": "Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What comes next: 4, 7, 10, 13, __?",
+    "options": [
+      "17",
+      "19",
+      "13",
+      "16"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The pattern adds 3 each time, so the next number is 16."
+  },
+  {
+    "id": "Q0061",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Ravi has 2 pencils. He gets 3 more. How many does he have now?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "2 + 3 = 5."
+  },
+  {
+    "id": "Q0062",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Ravi has 4 balls. He gets 3 more. How many does he have now?",
+    "options": [
+      "3",
+      "8",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 3,
+    "explanation": "4 + 3 = 7."
+  },
+  {
+    "id": "Q0063",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Ravi has 6 books. He gets 3 more. How many does he have now?",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "6 + 3 = 9."
+  },
+  {
+    "id": "Q0064",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Ravi has 8 apples. He gets 3 more. How many does he have now?",
+    "options": [
+      "10",
+      "12",
+      "11",
+      "7"
+    ],
+    "correctAnswer": 2,
+    "explanation": "8 + 3 = 11."
+  },
+  {
+    "id": "Q0065",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Ravi has 10 stars. He gets 3 more. How many does he have now?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "10 + 3 = 13."
+  },
+  {
+    "id": "Q0066",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Ravi has 4 apples. He gets 3 more. How many does he have now?",
+    "options": [
+      "3",
+      "7",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "4 + 3 = 7."
+  },
+  {
+    "id": "Q0067",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Ravi has 6 stars. He gets 3 more. How many does he have now?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "6 + 3 = 9."
+  },
+  {
+    "id": "Q0068",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Ravi has 8 pencils. He gets 3 more. How many does he have now?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "7"
+    ],
+    "correctAnswer": 1,
+    "explanation": "8 + 3 = 11."
+  },
+  {
+    "id": "Q0069",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Ravi has 10 balls. He gets 3 more. How many does he have now?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "9"
+    ],
+    "correctAnswer": 0,
+    "explanation": "10 + 3 = 13."
+  },
+  {
+    "id": "Q0070",
+    "subject": "Maths",
+    "topic": "Word Problems",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Ravi has 3 books. He gets 3 more. How many does he have now?",
+    "options": [
+      "5",
+      "7",
+      "2",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "3 + 3 = 6."
+  },
+  {
+    "id": "Q0071",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 1 groups of 5 minutes?",
+    "options": [
+      "10",
+      "15",
+      "5",
+      "0"
+    ],
+    "correctAnswer": 2,
+    "explanation": "1 groups of 5 minutes make 5 minutes."
+  },
+  {
+    "id": "Q0072",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 3 groups of 5 minutes?",
+    "options": [
+      "20",
+      "25",
+      "15",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "3 groups of 5 minutes make 15 minutes."
+  },
+  {
+    "id": "Q0073",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 5 groups of 5 minutes?",
+    "options": [
+      "30",
+      "20",
+      "25",
+      "35"
+    ],
+    "correctAnswer": 2,
+    "explanation": "5 groups of 5 minutes make 25 minutes."
+  },
+  {
+    "id": "Q0074",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 7 groups of 5 minutes?",
+    "options": [
+      "45",
+      "40",
+      "30",
+      "35"
+    ],
+    "correctAnswer": 3,
+    "explanation": "7 groups of 5 minutes make 35 minutes."
+  },
+  {
+    "id": "Q0075",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 9 groups of 5 minutes?",
+    "options": [
+      "50",
+      "55",
+      "40",
+      "45"
+    ],
+    "correctAnswer": 3,
+    "explanation": "9 groups of 5 minutes make 45 minutes."
+  },
+  {
+    "id": "Q0076",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 2 groups of 5 minutes?",
+    "options": [
+      "15",
+      "20",
+      "10",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "2 groups of 5 minutes make 10 minutes."
+  },
+  {
+    "id": "Q0077",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 4 groups of 5 minutes?",
+    "options": [
+      "30",
+      "25",
+      "20",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "4 groups of 5 minutes make 20 minutes."
+  },
+  {
+    "id": "Q0078",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 6 groups of 5 minutes?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "correctAnswer": 1,
+    "explanation": "6 groups of 5 minutes make 30 minutes."
+  },
+  {
+    "id": "Q0079",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 8 groups of 5 minutes?",
+    "options": [
+      "45",
+      "35",
+      "40",
+      "50"
+    ],
+    "correctAnswer": 2,
+    "explanation": "8 groups of 5 minutes make 40 minutes."
+  },
+  {
+    "id": "Q0080",
+    "subject": "Maths",
+    "topic": "Time",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "How many minutes are in 10 groups of 5 minutes?",
+    "options": [
+      "55",
+      "60",
+      "45",
+      "50"
+    ],
+    "correctAnswer": 3,
+    "explanation": "10 groups of 5 minutes make 50 minutes."
+  },
+  {
+    "id": "Q0081",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "centimetres",
+      "litres",
+      "kilograms",
+      "hours"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0082",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "hours",
+      "kilograms",
+      "centimetres",
+      "litres"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0083",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "hours",
+      "centimetres",
+      "kilograms",
+      "litres"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0084",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "centimetres",
+      "hours",
+      "kilograms",
+      "litres"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0085",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "hours",
+      "litres",
+      "centimetres",
+      "kilograms"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0086",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "hours",
+      "litres",
+      "kilograms",
+      "centimetres"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0087",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "kilograms",
+      "hours",
+      "litres",
+      "centimetres"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0088",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "centimetres",
+      "litres",
+      "kilograms",
+      "hours"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0089",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "litres",
+      "centimetres",
+      "kilograms",
+      "hours"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0090",
+    "subject": "Maths",
+    "topic": "Measurement",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which unit is best for measuring a pencil's length?",
+    "options": [
+      "litres",
+      "hours",
+      "centimetres",
+      "kilograms"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Centimetres measure length."
+  },
+  {
+    "id": "Q0091",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 2 equal pieces. What is one piece called?",
+    "options": [
+      "two whole pizzas",
+      "one metre",
+      "one-2th",
+      "the whole pizza"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One of 2 equal pieces is one-2th."
+  },
+  {
+    "id": "Q0092",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 4 equal pieces. What is one piece called?",
+    "options": [
+      "one-4th",
+      "the whole pizza",
+      "two whole pizzas",
+      "one metre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "One of 4 equal pieces is one-4th."
+  },
+  {
+    "id": "Q0093",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 3 equal pieces. What is one piece called?",
+    "options": [
+      "the whole pizza",
+      "two whole pizzas",
+      "one metre",
+      "one-3th"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One of 3 equal pieces is one-3th."
+  },
+  {
+    "id": "Q0094",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 2 equal pieces. What is one piece called?",
+    "options": [
+      "the whole pizza",
+      "one-2th",
+      "two whole pizzas",
+      "one metre"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One of 2 equal pieces is one-2th."
+  },
+  {
+    "id": "Q0095",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 4 equal pieces. What is one piece called?",
+    "options": [
+      "two whole pizzas",
+      "one-4th",
+      "one metre",
+      "the whole pizza"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One of 4 equal pieces is one-4th."
+  },
+  {
+    "id": "Q0096",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 4 equal pieces. What is one piece called?",
+    "options": [
+      "one metre",
+      "two whole pizzas",
+      "one-4th",
+      "the whole pizza"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One of 4 equal pieces is one-4th."
+  },
+  {
+    "id": "Q0097",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 3 equal pieces. What is one piece called?",
+    "options": [
+      "one metre",
+      "one-3th",
+      "the whole pizza",
+      "two whole pizzas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One of 3 equal pieces is one-3th."
+  },
+  {
+    "id": "Q0098",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 2 equal pieces. What is one piece called?",
+    "options": [
+      "one metre",
+      "two whole pizzas",
+      "one-2th",
+      "the whole pizza"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One of 2 equal pieces is one-2th."
+  },
+  {
+    "id": "Q0099",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 4 equal pieces. What is one piece called?",
+    "options": [
+      "two whole pizzas",
+      "one-4th",
+      "the whole pizza",
+      "one metre"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One of 4 equal pieces is one-4th."
+  },
+  {
+    "id": "Q0100",
+    "subject": "Maths",
+    "topic": "Fractions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A pizza is cut into 3 equal pieces. What is one piece called?",
+    "options": [
+      "the whole pizza",
+      "one metre",
+      "two whole pizzas",
+      "one-3th"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One of 3 equal pieces is one-3th."
+  },
+  {
+    "id": "Q0101",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'big'.",
+    "options": [
+      "small",
+      "big",
+      "bright",
+      "soft"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'small' is the opposite of 'big'."
+  },
+  {
+    "id": "Q0102",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'happy'.",
+    "options": [
+      "sad",
+      "bright",
+      "soft",
+      "happy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'sad' is the opposite of 'happy'."
+  },
+  {
+    "id": "Q0103",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'day'.",
+    "options": [
+      "day",
+      "soft",
+      "night",
+      "bright"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'night' is the opposite of 'day'."
+  },
+  {
+    "id": "Q0104",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'open'.",
+    "options": [
+      "closed",
+      "open",
+      "soft",
+      "bright"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'closed' is the opposite of 'open'."
+  },
+  {
+    "id": "Q0105",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'near'.",
+    "options": [
+      "far",
+      "bright",
+      "soft",
+      "near"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'far' is the opposite of 'near'."
+  },
+  {
+    "id": "Q0106",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'hot'.",
+    "options": [
+      "soft",
+      "hot",
+      "cold",
+      "bright"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'cold' is the opposite of 'hot'."
+  },
+  {
+    "id": "Q0107",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'fast'.",
+    "options": [
+      "slow",
+      "bright",
+      "soft",
+      "fast"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'slow' is the opposite of 'fast'."
+  },
+  {
+    "id": "Q0108",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'up'.",
+    "options": [
+      "soft",
+      "up",
+      "down",
+      "bright"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'down' is the opposite of 'up'."
+  },
+  {
+    "id": "Q0109",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'wet'.",
+    "options": [
+      "soft",
+      "wet",
+      "dry",
+      "bright"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'dry' is the opposite of 'wet'."
+  },
+  {
+    "id": "Q0110",
+    "subject": "English",
+    "topic": "Opposites",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the opposite of 'clean'.",
+    "options": [
+      "bright",
+      "soft",
+      "clean",
+      "dirty"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'dirty' is the opposite of 'clean'."
+  },
+  {
+    "id": "Q0111",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "quickly",
+      "beautiful",
+      "school",
+      "jump"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'school' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0112",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "teacher",
+      "beautiful",
+      "quickly",
+      "jump"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'teacher' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0113",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "quickly",
+      "bird",
+      "beautiful",
+      "jump"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'bird' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0114",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "quickly",
+      "jump",
+      "mother",
+      "beautiful"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'mother' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0115",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "chair",
+      "jump",
+      "quickly",
+      "beautiful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'chair' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0116",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "beautiful",
+      "quickly",
+      "jump",
+      "garden"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'garden' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0117",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "jump",
+      "pencil",
+      "quickly",
+      "beautiful"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'pencil' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0118",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "market",
+      "jump",
+      "quickly",
+      "beautiful"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'market' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0119",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "river",
+      "jump",
+      "beautiful",
+      "quickly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'river' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0120",
+    "subject": "English",
+    "topic": "Nouns",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which word is a naming word (noun)?",
+    "options": [
+      "beautiful",
+      "quickly",
+      "jump",
+      "doctor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'doctor' names a person, place, thing, or animal."
+  },
+  {
+    "id": "Q0121",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Fill in the blank: I ___ ready.",
+    "options": [
+      "are",
+      "am",
+      "be",
+      "is"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We say 'I am ready.'"
+  },
+  {
+    "id": "Q0122",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Fill in the blank: He ___ ready.",
+    "options": [
+      "am",
+      "be",
+      "are",
+      "is"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We say 'He is ready.'"
+  },
+  {
+    "id": "Q0123",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Fill in the blank: We ___ ready.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We say 'We are ready.'"
+  },
+  {
+    "id": "Q0124",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Fill in the blank: I ___ ready.",
+    "options": [
+      "is",
+      "am",
+      "be",
+      "are"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We say 'I am ready.'"
+  },
+  {
+    "id": "Q0125",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Fill in the blank: He ___ ready.",
+    "options": [
+      "are",
+      "be",
+      "am",
+      "is"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We say 'He is ready.'"
+  },
+  {
+    "id": "Q0126",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Fill in the blank: They ___ ready.",
+    "options": [
+      "am",
+      "be",
+      "is",
+      "are"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We say 'They are ready.'"
+  },
+  {
+    "id": "Q0127",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Fill in the blank: You ___ ready.",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We say 'You are ready.'"
+  },
+  {
+    "id": "Q0128",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Fill in the blank: She ___ ready.",
+    "options": [
+      "are",
+      "be",
+      "am",
+      "is"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We say 'She is ready.'"
+  },
+  {
+    "id": "Q0129",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Fill in the blank: They ___ ready.",
+    "options": [
+      "is",
+      "are",
+      "be",
+      "am"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We say 'They are ready.'"
+  },
+  {
+    "id": "Q0130",
+    "subject": "English",
+    "topic": "Grammar",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Fill in the blank: You ___ ready.",
+    "options": [
+      "am",
+      "are",
+      "is",
+      "be"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We say 'You are ready.'"
+  },
+  {
+    "id": "Q0131",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'cat'?",
+    "options": [
+      "caties",
+      "cat's",
+      "cates",
+      "cats"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add -s: cat becomes cats."
+  },
+  {
+    "id": "Q0132",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'book'?",
+    "options": [
+      "book's",
+      "bookes",
+      "bookies",
+      "books"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add -s: book becomes books."
+  },
+  {
+    "id": "Q0133",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'dog'?",
+    "options": [
+      "dogs",
+      "dogies",
+      "doges",
+      "dog's"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add -s: dog becomes dogs."
+  },
+  {
+    "id": "Q0134",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'tree'?",
+    "options": [
+      "treees",
+      "tree's",
+      "trees",
+      "treeies"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Add -s: tree becomes trees."
+  },
+  {
+    "id": "Q0135",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'toy'?",
+    "options": [
+      "toys",
+      "toyies",
+      "toyes",
+      "toy's"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add -s: toy becomes toys."
+  },
+  {
+    "id": "Q0136",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'bus'?",
+    "options": [
+      "buses",
+      "buss",
+      "bus's",
+      "busies"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Add -s: bus becomes buss."
+  },
+  {
+    "id": "Q0137",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'cup'?",
+    "options": [
+      "cupies",
+      "cup's",
+      "cupes",
+      "cups"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add -s: cup becomes cups."
+  },
+  {
+    "id": "Q0138",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'pen'?",
+    "options": [
+      "pen's",
+      "penies",
+      "pens",
+      "penes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Add -s: pen becomes pens."
+  },
+  {
+    "id": "Q0139",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'star'?",
+    "options": [
+      "stars",
+      "stares",
+      "staries",
+      "star's"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Add -s: star becomes stars."
+  },
+  {
+    "id": "Q0140",
+    "subject": "English",
+    "topic": "Plurals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is the plural of 'apple'?",
+    "options": [
+      "appleies",
+      "apple's",
+      "applees",
+      "apples"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Add -s: apple becomes apples."
+  },
+  {
+    "id": "Q0141",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "appl",
+      "apple",
+      "Applex",
+      "applee"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct spelling is apple."
+  },
+  {
+    "id": "Q0142",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "frien",
+      "friend",
+      "Friendx",
+      "friende"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct spelling is friend."
+  },
+  {
+    "id": "Q0143",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "Waterx",
+      "water",
+      "wate",
+      "watere"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct spelling is water."
+  },
+  {
+    "id": "Q0144",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "Plantx",
+      "plant",
+      "plante",
+      "plan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct spelling is plant."
+  },
+  {
+    "id": "Q0145",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "Rabbitx",
+      "rabbite",
+      "rabbi",
+      "rabbit"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct spelling is rabbit."
+  },
+  {
+    "id": "Q0146",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "schoole",
+      "Schoolx",
+      "schoo",
+      "school"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct spelling is school."
+  },
+  {
+    "id": "Q0147",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "tiger",
+      "tige",
+      "tigere",
+      "Tigerx"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The correct spelling is tiger."
+  },
+  {
+    "id": "Q0148",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "housee",
+      "hous",
+      "house",
+      "Housex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The correct spelling is house."
+  },
+  {
+    "id": "Q0149",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "yellowe",
+      "Yellowx",
+      "yello",
+      "yellow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The correct spelling is yellow."
+  },
+  {
+    "id": "Q0150",
+    "subject": "English",
+    "topic": "Spelling",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "flowe",
+      "flower",
+      "Flowerx",
+      "flowere"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct spelling is flower."
+  },
+  {
+    "id": "Q0151",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ orange.",
+    "options": [
+      "a",
+      "are",
+      "thee",
+      "an"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0152",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ ice cream.",
+    "options": [
+      "an",
+      "a",
+      "thee",
+      "are"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0153",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ kite.",
+    "options": [
+      "are",
+      "thee",
+      "an",
+      "a"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Use 'a' in this sentence."
+  },
+  {
+    "id": "Q0154",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ orange.",
+    "options": [
+      "a",
+      "thee",
+      "are",
+      "an"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0155",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ ice cream.",
+    "options": [
+      "thee",
+      "an",
+      "a",
+      "are"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0156",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ book.",
+    "options": [
+      "a",
+      "an",
+      "are",
+      "thee"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Use 'a' in this sentence."
+  },
+  {
+    "id": "Q0157",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ elephant.",
+    "options": [
+      "an",
+      "are",
+      "a",
+      "thee"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0158",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ umbrella.",
+    "options": [
+      "thee",
+      "are",
+      "a",
+      "an"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0159",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ book.",
+    "options": [
+      "thee",
+      "are",
+      "a",
+      "an"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Use 'a' in this sentence."
+  },
+  {
+    "id": "Q0160",
+    "subject": "English",
+    "topic": "Articles",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Fill in the blank: I see ___ elephant.",
+    "options": [
+      "an",
+      "a",
+      "thee",
+      "are"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Use 'an' in this sentence."
+  },
+  {
+    "id": "Q0161",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'cat'?",
+    "options": [
+      "fish",
+      "dog",
+      "cup",
+      "hat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'cat' and 'hat' rhyme."
+  },
+  {
+    "id": "Q0162",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'cake'?",
+    "options": [
+      "dog",
+      "cup",
+      "lake",
+      "fish"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'cake' and 'lake' rhyme."
+  },
+  {
+    "id": "Q0163",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'light'?",
+    "options": [
+      "cup",
+      "dog",
+      "fish",
+      "night"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'light' and 'night' rhyme."
+  },
+  {
+    "id": "Q0164",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'bell'?",
+    "options": [
+      "shell",
+      "dog",
+      "fish",
+      "cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'bell' and 'shell' rhyme."
+  },
+  {
+    "id": "Q0165",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'blue'?",
+    "options": [
+      "true",
+      "fish",
+      "cup",
+      "dog"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'blue' and 'true' rhyme."
+  },
+  {
+    "id": "Q0166",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'sun'?",
+    "options": [
+      "fish",
+      "cup",
+      "dog",
+      "fun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'sun' and 'fun' rhyme."
+  },
+  {
+    "id": "Q0167",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'bee'?",
+    "options": [
+      "tree",
+      "cup",
+      "fish",
+      "dog"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'bee' and 'tree' rhyme."
+  },
+  {
+    "id": "Q0168",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'log'?",
+    "options": [
+      "frog",
+      "cup",
+      "dog",
+      "fish"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'log' and 'frog' rhyme."
+  },
+  {
+    "id": "Q0169",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'fox'?",
+    "options": [
+      "dog",
+      "fish",
+      "cup",
+      "box"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'fox' and 'box' rhyme."
+  },
+  {
+    "id": "Q0170",
+    "subject": "English",
+    "topic": "Rhyming Words",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which word rhymes with 'day'?",
+    "options": [
+      "cup",
+      "dog",
+      "fish",
+      "play"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'day' and 'play' rhyme."
+  },
+  {
+    "id": "Q0171",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "The bird is ___ the nest.",
+    "options": [
+      "under",
+      "behind",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'in' tells where the object is."
+  },
+  {
+    "id": "Q0172",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "The book is ___ the desk.",
+    "options": [
+      "behind",
+      "under",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'on' tells where the object is."
+  },
+  {
+    "id": "Q0173",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "The bird is ___ the nest.",
+    "options": [
+      "under",
+      "on",
+      "in",
+      "behind"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'in' tells where the object is."
+  },
+  {
+    "id": "Q0174",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "The book is ___ the desk.",
+    "options": [
+      "in",
+      "under",
+      "on",
+      "behind"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'on' tells where the object is."
+  },
+  {
+    "id": "Q0175",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "The bird is ___ the nest.",
+    "options": [
+      "in",
+      "under",
+      "on",
+      "behind"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'in' tells where the object is."
+  },
+  {
+    "id": "Q0176",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "The cat is ___ the box.",
+    "options": [
+      "inside",
+      "under",
+      "in",
+      "on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'inside' tells where the object is."
+  },
+  {
+    "id": "Q0177",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "The ball is ___ the table.",
+    "options": [
+      "in",
+      "on",
+      "behind",
+      "under"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'under' tells where the object is."
+  },
+  {
+    "id": "Q0178",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "The cat is ___ the box.",
+    "options": [
+      "inside",
+      "under",
+      "on",
+      "in"
+    ],
+    "correctAnswer": 0,
+    "explanation": "'inside' tells where the object is."
+  },
+  {
+    "id": "Q0179",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "The ball is ___ the table.",
+    "options": [
+      "in",
+      "on",
+      "behind",
+      "under"
+    ],
+    "correctAnswer": 3,
+    "explanation": "'under' tells where the object is."
+  },
+  {
+    "id": "Q0180",
+    "subject": "English",
+    "topic": "Prepositions",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "The cat is ___ the box.",
+    "options": [
+      "in",
+      "on",
+      "inside",
+      "under"
+    ],
+    "correctAnswer": 2,
+    "explanation": "'inside' tells where the object is."
+  },
+  {
+    "id": "Q0181",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "I like mangoes.",
+      "i like mangoes.",
+      "None of these",
+      "I like mangoes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0182",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "The sun is hot.",
+      "The sun is hot",
+      "The sun are hot.",
+      "the sun is hot."
+    ],
+    "correctAnswer": 0,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0183",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "This is my bag",
+      "This are my bag.",
+      "This is my bag.",
+      "this is my bag."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0184",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "She is my friend.",
+      "she is my friend.",
+      "She are my friend.",
+      "She is my friend"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0185",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "We play together",
+      "we play together.",
+      "None of these",
+      "We play together."
+    ],
+    "correctAnswer": 3,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0186",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "she is my friend.",
+      "She are my friend.",
+      "She is my friend",
+      "She is my friend."
+    ],
+    "correctAnswer": 3,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0187",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "We play together.",
+      "we play together.",
+      "None of these",
+      "We play together"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0188",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "i like mangoes.",
+      "None of these",
+      "I like mangoes",
+      "I like mangoes."
+    ],
+    "correctAnswer": 3,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0189",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "The sun are hot.",
+      "The sun is hot",
+      "The sun is hot.",
+      "the sun is hot."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0190",
+    "subject": "English",
+    "topic": "Sentences",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "This is my bag.",
+      "this is my bag.",
+      "This are my bag.",
+      "This is my bag"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A sentence begins with a capital letter and ends with punctuation."
+  },
+  {
+    "id": "Q0191",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Exclamation mark (!)",
+      "Full stop (.)",
+      "Question mark (?)",
+      "Comma (,)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0192",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Question mark (?)",
+      "Full stop (.)",
+      "Comma (,)",
+      "Exclamation mark (!)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0193",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Full stop (.)",
+      "Comma (,)",
+      "Exclamation mark (!)",
+      "Question mark (?)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0194",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Question mark (?)",
+      "Full stop (.)",
+      "Exclamation mark (!)",
+      "Comma (,)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0195",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Question mark (?)",
+      "Comma (,)",
+      "Exclamation mark (!)",
+      "Full stop (.)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0196",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Question mark (?)",
+      "Exclamation mark (!)",
+      "Comma (,)",
+      "Full stop (.)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0197",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Exclamation mark (!)",
+      "Full stop (.)",
+      "Question mark (?)",
+      "Comma (,)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0198",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Comma (,)",
+      "Full stop (.)",
+      "Question mark (?)",
+      "Exclamation mark (!)"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0199",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Full stop (.)",
+      "Exclamation mark (!)",
+      "Comma (,)",
+      "Question mark (?)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0200",
+    "subject": "English",
+    "topic": "Punctuation",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which mark usually ends a question?",
+    "options": [
+      "Question mark (?)",
+      "Full stop (.)",
+      "Comma (,)",
+      "Exclamation mark (!)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A question usually ends with a question mark."
+  },
+  {
+    "id": "Q0201",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which part of a plant usually grows under the ground?",
+    "options": [
+      "Roots",
+      "Flower",
+      "Leaf",
+      "Fruit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0202",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about plants?",
+    "options": [
+      "Roots",
+      "Leaf",
+      "Fruit",
+      "Flower"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0203",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which part of a plant usually grows under the ground?",
+    "options": [
+      "Roots",
+      "Leaf",
+      "Flower",
+      "Fruit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0204",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about plants?",
+    "options": [
+      "Roots",
+      "Flower",
+      "Fruit",
+      "Leaf"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0205",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which part of a plant usually grows under the ground?",
+    "options": [
+      "Flower",
+      "Leaf",
+      "Fruit",
+      "Roots"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0206",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which part of a plant usually grows under the ground?",
+    "options": [
+      "Flower",
+      "Roots",
+      "Fruit",
+      "Leaf"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0207",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about plants.",
+    "options": [
+      "Fruit",
+      "Leaf",
+      "Flower",
+      "Roots"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0208",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which part of a plant usually grows under the ground?",
+    "options": [
+      "Roots",
+      "Fruit",
+      "Leaf",
+      "Flower"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0209",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about plants.",
+    "options": [
+      "Fruit",
+      "Flower",
+      "Roots",
+      "Leaf"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0210",
+    "subject": "Science",
+    "topic": "Plants",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which part of a plant usually grows under the ground?",
+    "options": [
+      "Flower",
+      "Fruit",
+      "Roots",
+      "Leaf"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Roots grow in soil and take in water."
+  },
+  {
+    "id": "Q0211",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which animal commonly gives us milk?",
+    "options": [
+      "Cow",
+      "Tiger",
+      "Lion",
+      "Fox"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0212",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about animals?",
+    "options": [
+      "Fox",
+      "Lion",
+      "Cow",
+      "Tiger"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0213",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which animal commonly gives us milk?",
+    "options": [
+      "Tiger",
+      "Lion",
+      "Fox",
+      "Cow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0214",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about animals?",
+    "options": [
+      "Lion",
+      "Tiger",
+      "Cow",
+      "Fox"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0215",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which animal commonly gives us milk?",
+    "options": [
+      "Tiger",
+      "Fox",
+      "Lion",
+      "Cow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0216",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which animal commonly gives us milk?",
+    "options": [
+      "Cow",
+      "Fox",
+      "Tiger",
+      "Lion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0217",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about animals.",
+    "options": [
+      "Lion",
+      "Fox",
+      "Tiger",
+      "Cow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0218",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which animal commonly gives us milk?",
+    "options": [
+      "Tiger",
+      "Lion",
+      "Cow",
+      "Fox"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0219",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about animals.",
+    "options": [
+      "Fox",
+      "Tiger",
+      "Lion",
+      "Cow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0220",
+    "subject": "Science",
+    "topic": "Animals",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which animal commonly gives us milk?",
+    "options": [
+      "Lion",
+      "Cow",
+      "Tiger",
+      "Fox"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cows are commonly kept for milk."
+  },
+  {
+    "id": "Q0221",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which body part helps us hear?",
+    "options": [
+      "Tongue",
+      "Nose",
+      "Eyes",
+      "Ears"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0222",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about body parts?",
+    "options": [
+      "Ears",
+      "Tongue",
+      "Nose",
+      "Eyes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0223",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which body part helps us hear?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Ears",
+      "Tongue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0224",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about body parts?",
+    "options": [
+      "Ears",
+      "Eyes",
+      "Nose",
+      "Tongue"
+    ],
+    "correctAnswer": 0,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0225",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which body part helps us hear?",
+    "options": [
+      "Nose",
+      "Tongue",
+      "Eyes",
+      "Ears"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0226",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which body part helps us hear?",
+    "options": [
+      "Ears",
+      "Nose",
+      "Tongue",
+      "Eyes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0227",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about body parts.",
+    "options": [
+      "Tongue",
+      "Eyes",
+      "Ears",
+      "Nose"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0228",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which body part helps us hear?",
+    "options": [
+      "Ears",
+      "Nose",
+      "Tongue",
+      "Eyes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0229",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about body parts.",
+    "options": [
+      "Nose",
+      "Ears",
+      "Tongue",
+      "Eyes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0230",
+    "subject": "Science",
+    "topic": "Body Parts",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which body part helps us hear?",
+    "options": [
+      "Nose",
+      "Eyes",
+      "Tongue",
+      "Ears"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We use our ears to hear."
+  },
+  {
+    "id": "Q0231",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which sense helps us smell a flower?",
+    "options": [
+      "Smell",
+      "Hearing",
+      "Sight",
+      "Touch"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0232",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about five senses?",
+    "options": [
+      "Sight",
+      "Smell",
+      "Touch",
+      "Hearing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0233",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which sense helps us smell a flower?",
+    "options": [
+      "Hearing",
+      "Smell",
+      "Touch",
+      "Sight"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0234",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about five senses?",
+    "options": [
+      "Smell",
+      "Touch",
+      "Hearing",
+      "Sight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0235",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which sense helps us smell a flower?",
+    "options": [
+      "Hearing",
+      "Touch",
+      "Smell",
+      "Sight"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0236",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which sense helps us smell a flower?",
+    "options": [
+      "Smell",
+      "Hearing",
+      "Touch",
+      "Sight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0237",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about five senses.",
+    "options": [
+      "Sight",
+      "Touch",
+      "Hearing",
+      "Smell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0238",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which sense helps us smell a flower?",
+    "options": [
+      "Sight",
+      "Smell",
+      "Hearing",
+      "Touch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0239",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about five senses.",
+    "options": [
+      "Smell",
+      "Sight",
+      "Hearing",
+      "Touch"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0240",
+    "subject": "Science",
+    "topic": "Five Senses",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which sense helps us smell a flower?",
+    "options": [
+      "Sight",
+      "Touch",
+      "Hearing",
+      "Smell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Our nose helps us smell."
+  },
+  {
+    "id": "Q0241",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which food helps build strong bones?",
+    "options": [
+      "Milk",
+      "Chips",
+      "Candy",
+      "Soda"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0242",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about food and health?",
+    "options": [
+      "Milk",
+      "Chips",
+      "Soda",
+      "Candy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0243",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which food helps build strong bones?",
+    "options": [
+      "Milk",
+      "Candy",
+      "Soda",
+      "Chips"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0244",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about food and health?",
+    "options": [
+      "Milk",
+      "Candy",
+      "Chips",
+      "Soda"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0245",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which food helps build strong bones?",
+    "options": [
+      "Chips",
+      "Soda",
+      "Milk",
+      "Candy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0246",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which food helps build strong bones?",
+    "options": [
+      "Candy",
+      "Soda",
+      "Milk",
+      "Chips"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0247",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about food and health.",
+    "options": [
+      "Candy",
+      "Chips",
+      "Milk",
+      "Soda"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0248",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which food helps build strong bones?",
+    "options": [
+      "Chips",
+      "Candy",
+      "Milk",
+      "Soda"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0249",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about food and health.",
+    "options": [
+      "Milk",
+      "Candy",
+      "Chips",
+      "Soda"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0250",
+    "subject": "Science",
+    "topic": "Food and Health",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which food helps build strong bones?",
+    "options": [
+      "Soda",
+      "Milk",
+      "Candy",
+      "Chips"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Milk contains calcium."
+  },
+  {
+    "id": "Q0251",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What do dark clouds sometimes bring?",
+    "options": [
+      "Rain",
+      "Sand",
+      "Stones",
+      "Leaves"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0252",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about weather?",
+    "options": [
+      "Sand",
+      "Leaves",
+      "Rain",
+      "Stones"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0253",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What do dark clouds sometimes bring?",
+    "options": [
+      "Leaves",
+      "Rain",
+      "Sand",
+      "Stones"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0254",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about weather?",
+    "options": [
+      "Rain",
+      "Leaves",
+      "Stones",
+      "Sand"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0255",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What do dark clouds sometimes bring?",
+    "options": [
+      "Rain",
+      "Leaves",
+      "Stones",
+      "Sand"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0256",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What do dark clouds sometimes bring?",
+    "options": [
+      "Leaves",
+      "Rain",
+      "Stones",
+      "Sand"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0257",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about weather.",
+    "options": [
+      "Stones",
+      "Sand",
+      "Rain",
+      "Leaves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0258",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What do dark clouds sometimes bring?",
+    "options": [
+      "Stones",
+      "Rain",
+      "Sand",
+      "Leaves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0259",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about weather.",
+    "options": [
+      "Leaves",
+      "Sand",
+      "Stones",
+      "Rain"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0260",
+    "subject": "Science",
+    "topic": "Weather",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What do dark clouds sometimes bring?",
+    "options": [
+      "Leaves",
+      "Stones",
+      "Sand",
+      "Rain"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rain can fall from clouds."
+  },
+  {
+    "id": "Q0261",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which object is usually made of glass?",
+    "options": [
+      "Woollen cap",
+      "Cotton shirt",
+      "Window pane",
+      "Paper bag"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0262",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about materials?",
+    "options": [
+      "Paper bag",
+      "Woollen cap",
+      "Cotton shirt",
+      "Window pane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0263",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which object is usually made of glass?",
+    "options": [
+      "Window pane",
+      "Paper bag",
+      "Cotton shirt",
+      "Woollen cap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0264",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about materials?",
+    "options": [
+      "Window pane",
+      "Cotton shirt",
+      "Paper bag",
+      "Woollen cap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0265",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which object is usually made of glass?",
+    "options": [
+      "Woollen cap",
+      "Cotton shirt",
+      "Window pane",
+      "Paper bag"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0266",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which object is usually made of glass?",
+    "options": [
+      "Paper bag",
+      "Cotton shirt",
+      "Woollen cap",
+      "Window pane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0267",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about materials.",
+    "options": [
+      "Woollen cap",
+      "Cotton shirt",
+      "Window pane",
+      "Paper bag"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0268",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which object is usually made of glass?",
+    "options": [
+      "Window pane",
+      "Cotton shirt",
+      "Paper bag",
+      "Woollen cap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0269",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about materials.",
+    "options": [
+      "Paper bag",
+      "Cotton shirt",
+      "Window pane",
+      "Woollen cap"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0270",
+    "subject": "Science",
+    "topic": "Materials",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which object is usually made of glass?",
+    "options": [
+      "Woollen cap",
+      "Paper bag",
+      "Cotton shirt",
+      "Window pane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Many windows have glass panes."
+  },
+  {
+    "id": "Q0271",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Where should waste paper go?",
+    "options": [
+      "Recycling bin",
+      "Pond",
+      "River",
+      "Road"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0272",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about environment?",
+    "options": [
+      "Recycling bin",
+      "Road",
+      "Pond",
+      "River"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0273",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Where should waste paper go?",
+    "options": [
+      "Pond",
+      "River",
+      "Recycling bin",
+      "Road"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0274",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about environment?",
+    "options": [
+      "Road",
+      "Recycling bin",
+      "River",
+      "Pond"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0275",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Where should waste paper go?",
+    "options": [
+      "Recycling bin",
+      "River",
+      "Pond",
+      "Road"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0276",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Where should waste paper go?",
+    "options": [
+      "Pond",
+      "Recycling bin",
+      "River",
+      "Road"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0277",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about environment.",
+    "options": [
+      "Recycling bin",
+      "Pond",
+      "River",
+      "Road"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0278",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Where should waste paper go?",
+    "options": [
+      "Pond",
+      "Recycling bin",
+      "River",
+      "Road"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0279",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about environment.",
+    "options": [
+      "River",
+      "Recycling bin",
+      "Pond",
+      "Road"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0280",
+    "subject": "Science",
+    "topic": "Environment",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Where should waste paper go?",
+    "options": [
+      "River",
+      "Recycling bin",
+      "Pond",
+      "Road"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paper can often be recycled."
+  },
+  {
+    "id": "Q0281",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What should you do before crossing a road?",
+    "options": [
+      "Close your eyes",
+      "Run without looking",
+      "Play on the road",
+      "Look both ways and use a safe crossing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0282",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about safety?",
+    "options": [
+      "Look both ways and use a safe crossing",
+      "Play on the road",
+      "Close your eyes",
+      "Run without looking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0283",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What should you do before crossing a road?",
+    "options": [
+      "Look both ways and use a safe crossing",
+      "Play on the road",
+      "Close your eyes",
+      "Run without looking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0284",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about safety?",
+    "options": [
+      "Run without looking",
+      "Play on the road",
+      "Close your eyes",
+      "Look both ways and use a safe crossing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0285",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What should you do before crossing a road?",
+    "options": [
+      "Run without looking",
+      "Play on the road",
+      "Look both ways and use a safe crossing",
+      "Close your eyes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0286",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What should you do before crossing a road?",
+    "options": [
+      "Play on the road",
+      "Close your eyes",
+      "Run without looking",
+      "Look both ways and use a safe crossing"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0287",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about safety.",
+    "options": [
+      "Run without looking",
+      "Close your eyes",
+      "Look both ways and use a safe crossing",
+      "Play on the road"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0288",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What should you do before crossing a road?",
+    "options": [
+      "Look both ways and use a safe crossing",
+      "Play on the road",
+      "Close your eyes",
+      "Run without looking"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0289",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about safety.",
+    "options": [
+      "Run without looking",
+      "Look both ways and use a safe crossing",
+      "Play on the road",
+      "Close your eyes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0290",
+    "subject": "Science",
+    "topic": "Safety",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: What should you do before crossing a road?",
+    "options": [
+      "Close your eyes",
+      "Look both ways and use a safe crossing",
+      "Play on the road",
+      "Run without looking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Look carefully and cross with an adult or at a safe crossing."
+  },
+  {
+    "id": "Q0291",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which one is a living thing?",
+    "options": [
+      "Stone",
+      "Chair",
+      "Pencil",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0292",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about living things?",
+    "options": [
+      "Butterfly",
+      "Stone",
+      "Pencil",
+      "Chair"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0293",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which one is a living thing?",
+    "options": [
+      "Chair",
+      "Stone",
+      "Pencil",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0294",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which is true about living things?",
+    "options": [
+      "Chair",
+      "Butterfly",
+      "Stone",
+      "Pencil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0295",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which one is a living thing?",
+    "options": [
+      "Butterfly",
+      "Chair",
+      "Stone",
+      "Pencil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0296",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which one is a living thing?",
+    "options": [
+      "Stone",
+      "Pencil",
+      "Chair",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0297",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about living things.",
+    "options": [
+      "Stone",
+      "Butterfly",
+      "Pencil",
+      "Chair"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0298",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which one is a living thing?",
+    "options": [
+      "Chair",
+      "Pencil",
+      "Stone",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0299",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about living things.",
+    "options": [
+      "Stone",
+      "Pencil",
+      "Chair",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0300",
+    "subject": "Science",
+    "topic": "Living Things",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Select the best answer: Which one is a living thing?",
+    "options": [
+      "Stone",
+      "Chair",
+      "Pencil",
+      "Butterfly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A butterfly grows and needs food."
+  },
+  {
+    "id": "Q0301",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is the name of our country?",
+    "options": [
+      "Brazil",
+      "Japan",
+      "Italy",
+      "India"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0302",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to india?",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Japan",
+      "India"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0303",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What is the name of our country?",
+    "options": [
+      "India",
+      "Italy",
+      "Japan",
+      "Brazil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0304",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to india?",
+    "options": [
+      "India",
+      "Italy",
+      "Brazil",
+      "Japan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0305",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What is the name of our country?",
+    "options": [
+      "Japan",
+      "India",
+      "Brazil",
+      "Italy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0306",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (India)",
+    "options": [
+      "Japan",
+      "India",
+      "Brazil",
+      "Italy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0307",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about india.",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Japan",
+      "India"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0308",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (India)",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Japan",
+      "India"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0309",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about india.",
+    "options": [
+      "India",
+      "Japan",
+      "Brazil",
+      "Italy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0310",
+    "subject": "General Knowledge",
+    "topic": "India",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (India)",
+    "options": [
+      "India",
+      "Italy",
+      "Japan",
+      "Brazil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India is the country named in the question."
+  },
+  {
+    "id": "Q0311",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many days are there in a week?",
+    "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "correctAnswer": 2,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0312",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to days and months?",
+    "options": [
+      "Six",
+      "Eight",
+      "Seven",
+      "Five"
+    ],
+    "correctAnswer": 2,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0313",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many days are there in a week?",
+    "options": [
+      "Seven",
+      "Five",
+      "Six",
+      "Eight"
+    ],
+    "correctAnswer": 0,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0314",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to days and months?",
+    "options": [
+      "Six",
+      "Eight",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0315",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "How many days are there in a week?",
+    "options": [
+      "Six",
+      "Seven",
+      "Five",
+      "Eight"
+    ],
+    "correctAnswer": 1,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0316",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Days and Months)",
+    "options": [
+      "Eight",
+      "Six",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0317",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about days and months.",
+    "options": [
+      "Six",
+      "Eight",
+      "Seven",
+      "Five"
+    ],
+    "correctAnswer": 2,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0318",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Days and Months)",
+    "options": [
+      "Six",
+      "Eight",
+      "Seven",
+      "Five"
+    ],
+    "correctAnswer": 2,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0319",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about days and months.",
+    "options": [
+      "Seven",
+      "Eight",
+      "Six",
+      "Five"
+    ],
+    "correctAnswer": 0,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0320",
+    "subject": "General Knowledge",
+    "topic": "Days and Months",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Days and Months)",
+    "options": [
+      "Eight",
+      "Seven",
+      "Six",
+      "Five"
+    ],
+    "correctAnswer": 1,
+    "explanation": "There are seven days in a week."
+  },
+  {
+    "id": "Q0321",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which vehicle travels on railway tracks?",
+    "options": [
+      "Train",
+      "Bus",
+      "Boat",
+      "Bicycle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0322",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to transport?",
+    "options": [
+      "Train",
+      "Bus",
+      "Boat",
+      "Bicycle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0323",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which vehicle travels on railway tracks?",
+    "options": [
+      "Boat",
+      "Train",
+      "Bus",
+      "Bicycle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0324",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to transport?",
+    "options": [
+      "Boat",
+      "Bus",
+      "Bicycle",
+      "Train"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0325",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which vehicle travels on railway tracks?",
+    "options": [
+      "Boat",
+      "Bus",
+      "Bicycle",
+      "Train"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0326",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Transport)",
+    "options": [
+      "Bus",
+      "Boat",
+      "Bicycle",
+      "Train"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0327",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about transport.",
+    "options": [
+      "Boat",
+      "Train",
+      "Bus",
+      "Bicycle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0328",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Transport)",
+    "options": [
+      "Train",
+      "Bus",
+      "Bicycle",
+      "Boat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0329",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about transport.",
+    "options": [
+      "Train",
+      "Boat",
+      "Bicycle",
+      "Bus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0330",
+    "subject": "General Knowledge",
+    "topic": "Transport",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Transport)",
+    "options": [
+      "Boat",
+      "Bus",
+      "Train",
+      "Bicycle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A train travels on railway tracks."
+  },
+  {
+    "id": "Q0331",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Who helps us when we are sick?",
+    "options": [
+      "Doctor",
+      "Pilot",
+      "Farmer",
+      "Tailor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0332",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to community helpers?",
+    "options": [
+      "Tailor",
+      "Farmer",
+      "Doctor",
+      "Pilot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0333",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Who helps us when we are sick?",
+    "options": [
+      "Pilot",
+      "Doctor",
+      "Farmer",
+      "Tailor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0334",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to community helpers?",
+    "options": [
+      "Doctor",
+      "Pilot",
+      "Farmer",
+      "Tailor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0335",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Who helps us when we are sick?",
+    "options": [
+      "Tailor",
+      "Doctor",
+      "Pilot",
+      "Farmer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0336",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Community Helpers)",
+    "options": [
+      "Doctor",
+      "Pilot",
+      "Farmer",
+      "Tailor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0337",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about community helpers.",
+    "options": [
+      "Pilot",
+      "Farmer",
+      "Doctor",
+      "Tailor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0338",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Community Helpers)",
+    "options": [
+      "Farmer",
+      "Doctor",
+      "Tailor",
+      "Pilot"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0339",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about community helpers.",
+    "options": [
+      "Doctor",
+      "Pilot",
+      "Farmer",
+      "Tailor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0340",
+    "subject": "General Knowledge",
+    "topic": "Community Helpers",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Community Helpers)",
+    "options": [
+      "Pilot",
+      "Farmer",
+      "Tailor",
+      "Doctor"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A doctor helps care for sick people."
+  },
+  {
+    "id": "Q0341",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many players from one football team are on the field?",
+    "options": [
+      "Eleven",
+      "Five",
+      "Seven",
+      "Nine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0342",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to sports?",
+    "options": [
+      "Eleven",
+      "Nine",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0343",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "How many players from one football team are on the field?",
+    "options": [
+      "Seven",
+      "Five",
+      "Nine",
+      "Eleven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0344",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to sports?",
+    "options": [
+      "Seven",
+      "Five",
+      "Eleven",
+      "Nine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0345",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "How many players from one football team are on the field?",
+    "options": [
+      "Nine",
+      "Seven",
+      "Five",
+      "Eleven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0346",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Sports)",
+    "options": [
+      "Five",
+      "Nine",
+      "Eleven",
+      "Seven"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0347",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about sports.",
+    "options": [
+      "Five",
+      "Eleven",
+      "Nine",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0348",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Sports)",
+    "options": [
+      "Five",
+      "Eleven",
+      "Nine",
+      "Seven"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0349",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about sports.",
+    "options": [
+      "Eleven",
+      "Five",
+      "Seven",
+      "Nine"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0350",
+    "subject": "General Knowledge",
+    "topic": "Sports",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Sports)",
+    "options": [
+      "Seven",
+      "Nine",
+      "Eleven",
+      "Five"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A standard football team has eleven players on the field."
+  },
+  {
+    "id": "Q0351",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Where can we borrow books?",
+    "options": [
+      "Bakery",
+      "Farm",
+      "Library",
+      "Garage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0352",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to places?",
+    "options": [
+      "Library",
+      "Garage",
+      "Bakery",
+      "Farm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0353",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Where can we borrow books?",
+    "options": [
+      "Library",
+      "Bakery",
+      "Farm",
+      "Garage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0354",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to places?",
+    "options": [
+      "Garage",
+      "Library",
+      "Bakery",
+      "Farm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0355",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Where can we borrow books?",
+    "options": [
+      "Farm",
+      "Bakery",
+      "Garage",
+      "Library"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0356",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Places)",
+    "options": [
+      "Library",
+      "Garage",
+      "Farm",
+      "Bakery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0357",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about places.",
+    "options": [
+      "Farm",
+      "Garage",
+      "Library",
+      "Bakery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0358",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Places)",
+    "options": [
+      "Bakery",
+      "Farm",
+      "Garage",
+      "Library"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0359",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about places.",
+    "options": [
+      "Garage",
+      "Farm",
+      "Library",
+      "Bakery"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0360",
+    "subject": "General Knowledge",
+    "topic": "Places",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Places)",
+    "options": [
+      "Garage",
+      "Bakery",
+      "Library",
+      "Farm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A library lends books."
+  },
+  {
+    "id": "Q0361",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "When is Independence Day celebrated in India?",
+    "options": [
+      "2 October",
+      "14 November",
+      "26 January",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0362",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to national events?",
+    "options": [
+      "15 August",
+      "26 January",
+      "2 October",
+      "14 November"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0363",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "When is Independence Day celebrated in India?",
+    "options": [
+      "26 January",
+      "14 November",
+      "2 October",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0364",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to national events?",
+    "options": [
+      "26 January",
+      "15 August",
+      "14 November",
+      "2 October"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0365",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "When is Independence Day celebrated in India?",
+    "options": [
+      "14 November",
+      "2 October",
+      "26 January",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0366",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (National Events)",
+    "options": [
+      "2 October",
+      "15 August",
+      "26 January",
+      "14 November"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0367",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about national events.",
+    "options": [
+      "2 October",
+      "26 January",
+      "14 November",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0368",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (National Events)",
+    "options": [
+      "2 October",
+      "26 January",
+      "14 November",
+      "15 August"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0369",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about national events.",
+    "options": [
+      "26 January",
+      "2 October",
+      "15 August",
+      "14 November"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0370",
+    "subject": "General Knowledge",
+    "topic": "National Events",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (National Events)",
+    "options": [
+      "26 January",
+      "14 November",
+      "15 August",
+      "2 October"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India celebrates Independence Day on 15 August."
+  },
+  {
+    "id": "Q0371",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which planet do we live on?",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0372",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to earth and space?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Earth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0373",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which planet do we live on?",
+    "options": [
+      "Jupiter",
+      "Earth",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0374",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to earth and space?",
+    "options": [
+      "Jupiter",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0375",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which planet do we live on?",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Earth",
+      "Venus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0376",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Earth and Space)",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Venus",
+      "Earth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0377",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about earth and space.",
+    "options": [
+      "Jupiter",
+      "Venus",
+      "Mars",
+      "Earth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0378",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Earth and Space)",
+    "options": [
+      "Venus",
+      "Mars",
+      "Earth",
+      "Jupiter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0379",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about earth and space.",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Earth",
+      "Mars"
+    ],
+    "correctAnswer": 2,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0380",
+    "subject": "General Knowledge",
+    "topic": "Earth and Space",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Earth and Space)",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mars",
+      "Jupiter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "We live on planet Earth."
+  },
+  {
+    "id": "Q0381",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which instrument has black and white keys?",
+    "options": [
+      "Flute",
+      "Drum",
+      "Piano",
+      "Tambourine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0382",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to arts and culture?",
+    "options": [
+      "Flute",
+      "Piano",
+      "Drum",
+      "Tambourine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0383",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which instrument has black and white keys?",
+    "options": [
+      "Drum",
+      "Piano",
+      "Flute",
+      "Tambourine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0384",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to arts and culture?",
+    "options": [
+      "Flute",
+      "Drum",
+      "Piano",
+      "Tambourine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0385",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which instrument has black and white keys?",
+    "options": [
+      "Tambourine",
+      "Piano",
+      "Flute",
+      "Drum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0386",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Arts and Culture)",
+    "options": [
+      "Piano",
+      "Tambourine",
+      "Drum",
+      "Flute"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0387",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about arts and culture.",
+    "options": [
+      "Piano",
+      "Drum",
+      "Tambourine",
+      "Flute"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0388",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Arts and Culture)",
+    "options": [
+      "Tambourine",
+      "Drum",
+      "Piano",
+      "Flute"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0389",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about arts and culture.",
+    "options": [
+      "Tambourine",
+      "Piano",
+      "Flute",
+      "Drum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0390",
+    "subject": "General Knowledge",
+    "topic": "Arts and Culture",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Arts and Culture)",
+    "options": [
+      "Drum",
+      "Tambourine",
+      "Piano",
+      "Flute"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A piano has black and white keys."
+  },
+  {
+    "id": "Q0391",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which tool tells us the time?",
+    "options": [
+      "Pillow",
+      "Plate",
+      "Clock",
+      "Comb"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0392",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to everyday knowledge?",
+    "options": [
+      "Clock",
+      "Pillow",
+      "Plate",
+      "Comb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0393",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which tool tells us the time?",
+    "options": [
+      "Comb",
+      "Pillow",
+      "Clock",
+      "Plate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0394",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which of these is related to everyday knowledge?",
+    "options": [
+      "Plate",
+      "Comb",
+      "Pillow",
+      "Clock"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0395",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which tool tells us the time?",
+    "options": [
+      "Pillow",
+      "Comb",
+      "Clock",
+      "Plate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0396",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Everyday Knowledge)",
+    "options": [
+      "Plate",
+      "Comb",
+      "Clock",
+      "Pillow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0397",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about everyday knowledge.",
+    "options": [
+      "Clock",
+      "Plate",
+      "Pillow",
+      "Comb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0398",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Everyday Knowledge)",
+    "options": [
+      "Pillow",
+      "Comb",
+      "Clock",
+      "Plate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0399",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Choose the correct answer about everyday knowledge.",
+    "options": [
+      "Clock",
+      "Pillow",
+      "Plate",
+      "Comb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0400",
+    "subject": "General Knowledge",
+    "topic": "Everyday Knowledge",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which answer is true? (Everyday Knowledge)",
+    "options": [
+      "Comb",
+      "Clock",
+      "Plate",
+      "Pillow"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A clock tells us the time."
+  },
+  {
+    "id": "Q0401",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Find the next number: 1, 2, 3, 4, __.",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each number increases by 1."
+  },
+  {
+    "id": "Q0402",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Find the next number: 3, 6, 9, 12, __.",
+    "options": [
+      "15",
+      "17",
+      "16",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each number increases by 3."
+  },
+  {
+    "id": "Q0403",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Find the next number: 5, 6, 7, 8, __.",
+    "options": [
+      "9",
+      "11",
+      "10",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each number increases by 1."
+  },
+  {
+    "id": "Q0404",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Find the next number: 7, 10, 13, 16, __.",
+    "options": [
+      "21",
+      "16",
+      "20",
+      "19"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Each number increases by 3."
+  },
+  {
+    "id": "Q0405",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Find the next number: 1, 2, 3, 4, __.",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each number increases by 1."
+  },
+  {
+    "id": "Q0406",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Find the next number: 4, 8, 12, 16, __.",
+    "options": [
+      "22",
+      "21",
+      "20",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each number increases by 4."
+  },
+  {
+    "id": "Q0407",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Find the next number: 6, 8, 10, 12, __.",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each number increases by 2."
+  },
+  {
+    "id": "Q0408",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Find the next number: 8, 12, 16, 20, __.",
+    "options": [
+      "25",
+      "20",
+      "24",
+      "26"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each number increases by 4."
+  },
+  {
+    "id": "Q0409",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Find the next number: 2, 4, 6, 8, __.",
+    "options": [
+      "10",
+      "11",
+      "8",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each number increases by 2."
+  },
+  {
+    "id": "Q0410",
+    "subject": "Logical Reasoning",
+    "topic": "Number Patterns",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Find the next number: 4, 8, 12, 16, __.",
+    "options": [
+      "21",
+      "22",
+      "16",
+      "20"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Each number increases by 4."
+  },
+  {
+    "id": "Q0411",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: rose, lotus, lily, mango?",
+    "options": [
+      "lotus",
+      "rose",
+      "lily",
+      "mango"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mango is a fruit; the others are flowers."
+  },
+  {
+    "id": "Q0412",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: bus, train, apple, bicycle?",
+    "options": [
+      "bicycle",
+      "train",
+      "apple",
+      "bus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Apple is food; the others are vehicles."
+  },
+  {
+    "id": "Q0413",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: red, blue, green, table?",
+    "options": [
+      "green",
+      "blue",
+      "table",
+      "red"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Table is not a colour."
+  },
+  {
+    "id": "Q0414",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: cat, dog, cow, car?",
+    "options": [
+      "car",
+      "cow",
+      "dog",
+      "cat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Car is not an animal."
+  },
+  {
+    "id": "Q0415",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: circle, square, triangle, banana?",
+    "options": [
+      "triangle",
+      "circle",
+      "banana",
+      "square"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Banana is a fruit; the others are shapes."
+  },
+  {
+    "id": "Q0416",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: cat, dog, cow, car?",
+    "options": [
+      "dog",
+      "cow",
+      "car",
+      "cat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Car is not an animal."
+  },
+  {
+    "id": "Q0417",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: circle, square, triangle, banana?",
+    "options": [
+      "square",
+      "circle",
+      "triangle",
+      "banana"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Banana is a fruit; the others are shapes."
+  },
+  {
+    "id": "Q0418",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: rose, lotus, lily, mango?",
+    "options": [
+      "lily",
+      "rose",
+      "mango",
+      "lotus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mango is a fruit; the others are flowers."
+  },
+  {
+    "id": "Q0419",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: bus, train, apple, bicycle?",
+    "options": [
+      "apple",
+      "train",
+      "bicycle",
+      "bus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Apple is food; the others are vehicles."
+  },
+  {
+    "id": "Q0420",
+    "subject": "Logical Reasoning",
+    "topic": "Odd One Out",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Which one is different: red, blue, green, table?",
+    "options": [
+      "green",
+      "red",
+      "table",
+      "blue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Table is not a colour."
+  },
+  {
+    "id": "Q0421",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 1 or 3?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "0"
+    ],
+    "correctAnswer": 0,
+    "explanation": "1 is smaller than 3."
+  },
+  {
+    "id": "Q0422",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 3 or 5?",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "3 is smaller than 5."
+  },
+  {
+    "id": "Q0423",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 5 or 7?",
+    "options": [
+      "5",
+      "8",
+      "7",
+      "4"
+    ],
+    "correctAnswer": 0,
+    "explanation": "5 is smaller than 7."
+  },
+  {
+    "id": "Q0424",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 7 or 9?",
+    "options": [
+      "10",
+      "7",
+      "6",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "7 is smaller than 9."
+  },
+  {
+    "id": "Q0425",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 9 or 11?",
+    "options": [
+      "11",
+      "8",
+      "12",
+      "9"
+    ],
+    "correctAnswer": 3,
+    "explanation": "9 is smaller than 11."
+  },
+  {
+    "id": "Q0426",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 2 or 4?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "2 is smaller than 4."
+  },
+  {
+    "id": "Q0427",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 4 or 6?",
+    "options": [
+      "7",
+      "3",
+      "6",
+      "4"
+    ],
+    "correctAnswer": 3,
+    "explanation": "4 is smaller than 6."
+  },
+  {
+    "id": "Q0428",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 6 or 8?",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "6"
+    ],
+    "correctAnswer": 3,
+    "explanation": "6 is smaller than 8."
+  },
+  {
+    "id": "Q0429",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 8 or 10?",
+    "options": [
+      "11",
+      "7",
+      "8",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "8 is smaller than 10."
+  },
+  {
+    "id": "Q0430",
+    "subject": "Logical Reasoning",
+    "topic": "Ordering",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which number is smaller: 10 or 12?",
+    "options": [
+      "12",
+      "9",
+      "13",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "explanation": "10 is smaller than 12."
+  },
+  {
+    "id": "Q0431",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A puppy is a young dog. Which animal is the adult?",
+    "options": [
+      "cat",
+      "hen",
+      "cow",
+      "dog"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A puppy grows into a dog."
+  },
+  {
+    "id": "Q0432",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A calf is a young cow. Which animal is the adult?",
+    "options": [
+      "hen",
+      "dog",
+      "cat",
+      "cow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A calf grows into a cow."
+  },
+  {
+    "id": "Q0433",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A foal is a young horse. Which animal is the adult?",
+    "options": [
+      "cow",
+      "horse",
+      "dog",
+      "cat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A foal grows into a horse."
+  },
+  {
+    "id": "Q0434",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "A kitten is a young cat. Which animal is the adult?",
+    "options": [
+      "cow",
+      "cat",
+      "dog",
+      "hen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A kitten grows into a cat."
+  },
+  {
+    "id": "Q0435",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A chick is a young hen. Which animal is the adult?",
+    "options": [
+      "cat",
+      "cow",
+      "dog",
+      "hen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A chick grows into a hen."
+  },
+  {
+    "id": "Q0436",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A kitten is a young cat. Which animal is the adult?",
+    "options": [
+      "cat",
+      "dog",
+      "cow",
+      "hen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A kitten grows into a cat."
+  },
+  {
+    "id": "Q0437",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "A chick is a young hen. Which animal is the adult?",
+    "options": [
+      "cow",
+      "cat",
+      "hen",
+      "dog"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A chick grows into a hen."
+  },
+  {
+    "id": "Q0438",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A puppy is a young dog. Which animal is the adult?",
+    "options": [
+      "hen",
+      "cat",
+      "dog",
+      "cow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A puppy grows into a dog."
+  },
+  {
+    "id": "Q0439",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A calf is a young cow. Which animal is the adult?",
+    "options": [
+      "cow",
+      "hen",
+      "dog",
+      "cat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A calf grows into a cow."
+  },
+  {
+    "id": "Q0440",
+    "subject": "Logical Reasoning",
+    "topic": "Analogies",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "A foal is a young horse. Which animal is the adult?",
+    "options": [
+      "horse",
+      "cow",
+      "cat",
+      "dog"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A foal grows into a horse."
+  },
+  {
+    "id": "Q0441",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to north?",
+    "options": [
+      "east",
+      "west",
+      "south",
+      "north"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The opposite of north is south."
+  },
+  {
+    "id": "Q0442",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to east?",
+    "options": [
+      "east",
+      "west",
+      "south",
+      "north"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The opposite of east is west."
+  },
+  {
+    "id": "Q0443",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to north?",
+    "options": [
+      "west",
+      "south",
+      "north",
+      "east"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The opposite of north is south."
+  },
+  {
+    "id": "Q0444",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to east?",
+    "options": [
+      "west",
+      "north",
+      "south",
+      "east"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The opposite of east is west."
+  },
+  {
+    "id": "Q0445",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to north?",
+    "options": [
+      "west",
+      "south",
+      "east",
+      "north"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The opposite of north is south."
+  },
+  {
+    "id": "Q0446",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to west?",
+    "options": [
+      "north",
+      "south",
+      "east",
+      "west"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The opposite of west is east."
+  },
+  {
+    "id": "Q0447",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to south?",
+    "options": [
+      "west",
+      "south",
+      "north",
+      "east"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The opposite of south is north."
+  },
+  {
+    "id": "Q0448",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to west?",
+    "options": [
+      "south",
+      "west",
+      "east",
+      "north"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The opposite of west is east."
+  },
+  {
+    "id": "Q0449",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to south?",
+    "options": [
+      "east",
+      "west",
+      "north",
+      "south"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The opposite of south is north."
+  },
+  {
+    "id": "Q0450",
+    "subject": "Logical Reasoning",
+    "topic": "Directions",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which direction is opposite to west?",
+    "options": [
+      "north",
+      "east",
+      "south",
+      "west"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The opposite of west is east."
+  },
+  {
+    "id": "Q0451",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Is a apple a fruit or a vegetable?",
+    "options": [
+      "fruit",
+      "vehicle",
+      "furniture",
+      "school subject"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A apple is a fruit."
+  },
+  {
+    "id": "Q0452",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Is a carrot a fruit or a vegetable?",
+    "options": [
+      "furniture",
+      "school subject",
+      "vehicle",
+      "vegetable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A carrot is a vegetable."
+  },
+  {
+    "id": "Q0453",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Is a grape a fruit or a vegetable?",
+    "options": [
+      "vehicle",
+      "fruit",
+      "furniture",
+      "school subject"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A grape is a fruit."
+  },
+  {
+    "id": "Q0454",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Is a banana a fruit or a vegetable?",
+    "options": [
+      "fruit",
+      "vehicle",
+      "furniture",
+      "school subject"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A banana is a fruit."
+  },
+  {
+    "id": "Q0455",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Is a mango a fruit or a vegetable?",
+    "options": [
+      "school subject",
+      "fruit",
+      "furniture",
+      "vehicle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A mango is a fruit."
+  },
+  {
+    "id": "Q0456",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Is a banana a fruit or a vegetable?",
+    "options": [
+      "furniture",
+      "vehicle",
+      "school subject",
+      "fruit"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A banana is a fruit."
+  },
+  {
+    "id": "Q0457",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Is a mango a fruit or a vegetable?",
+    "options": [
+      "furniture",
+      "vehicle",
+      "fruit",
+      "school subject"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A mango is a fruit."
+  },
+  {
+    "id": "Q0458",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Is a apple a fruit or a vegetable?",
+    "options": [
+      "vehicle",
+      "fruit",
+      "school subject",
+      "furniture"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A apple is a fruit."
+  },
+  {
+    "id": "Q0459",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Is a carrot a fruit or a vegetable?",
+    "options": [
+      "furniture",
+      "vehicle",
+      "school subject",
+      "vegetable"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A carrot is a vegetable."
+  },
+  {
+    "id": "Q0460",
+    "subject": "Logical Reasoning",
+    "topic": "Grouping",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Is a grape a fruit or a vegetable?",
+    "options": [
+      "fruit",
+      "vehicle",
+      "school subject",
+      "furniture"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A grape is a fruit."
+  },
+  {
+    "id": "Q0461",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which shape has 3 sides?",
+    "options": [
+      "circle",
+      "pentagon",
+      "square",
+      "triangle"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A triangle has 3 sides."
+  },
+  {
+    "id": "Q0462",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which shape has 5 sides?",
+    "options": [
+      "circle",
+      "pentagon",
+      "triangle",
+      "square"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A pentagon has 5 sides."
+  },
+  {
+    "id": "Q0463",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which shape has 3 sides?",
+    "options": [
+      "circle",
+      "square",
+      "triangle",
+      "pentagon"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A triangle has 3 sides."
+  },
+  {
+    "id": "Q0464",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "Which shape has 5 sides?",
+    "options": [
+      "triangle",
+      "square",
+      "circle",
+      "pentagon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A pentagon has 5 sides."
+  },
+  {
+    "id": "Q0465",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which shape has 3 sides?",
+    "options": [
+      "triangle",
+      "circle",
+      "pentagon",
+      "square"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A triangle has 3 sides."
+  },
+  {
+    "id": "Q0466",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which shape has 6 sides?",
+    "options": [
+      "triangle",
+      "square",
+      "circle",
+      "hexagon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A hexagon has 6 sides."
+  },
+  {
+    "id": "Q0467",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "Which shape has 4 sides?",
+    "options": [
+      "square",
+      "triangle",
+      "circle",
+      "pentagon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A square has 4 sides."
+  },
+  {
+    "id": "Q0468",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which shape has 6 sides?",
+    "options": [
+      "circle",
+      "hexagon",
+      "triangle",
+      "square"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A hexagon has 6 sides."
+  },
+  {
+    "id": "Q0469",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which shape has 4 sides?",
+    "options": [
+      "pentagon",
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A square has 4 sides."
+  },
+  {
+    "id": "Q0470",
+    "subject": "Logical Reasoning",
+    "topic": "Shape Reasoning",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "Which shape has 6 sides?",
+    "options": [
+      "square",
+      "triangle",
+      "hexagon",
+      "circle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A hexagon has 6 sides."
+  },
+  {
+    "id": "Q0471",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 2 + 5?",
+    "options": [
+      "8",
+      "0",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "2 + 5 = 7."
+  },
+  {
+    "id": "Q0472",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 4 + 5?",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "0"
+    ],
+    "correctAnswer": 0,
+    "explanation": "4 + 5 = 9."
+  },
+  {
+    "id": "Q0473",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 6 + 5?",
+    "options": [
+      "1",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "6 + 5 = 11."
+  },
+  {
+    "id": "Q0474",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "What is 8 + 5?",
+    "options": [
+      "14",
+      "12",
+      "3",
+      "13"
+    ],
+    "correctAnswer": 3,
+    "explanation": "8 + 5 = 13."
+  },
+  {
+    "id": "Q0475",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 10 + 5?",
+    "options": [
+      "16",
+      "14",
+      "15",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "explanation": "10 + 5 = 15."
+  },
+  {
+    "id": "Q0476",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 4 + 5?",
+    "options": [
+      "0",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "4 + 5 = 9."
+  },
+  {
+    "id": "Q0477",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "What is 6 + 5?",
+    "options": [
+      "10",
+      "1",
+      "12",
+      "11"
+    ],
+    "correctAnswer": 3,
+    "explanation": "6 + 5 = 11."
+  },
+  {
+    "id": "Q0478",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 8 + 5?",
+    "options": [
+      "12",
+      "14",
+      "3",
+      "13"
+    ],
+    "correctAnswer": 3,
+    "explanation": "8 + 5 = 13."
+  },
+  {
+    "id": "Q0479",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 10 + 5?",
+    "options": [
+      "5",
+      "15",
+      "16",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "explanation": "10 + 5 = 15."
+  },
+  {
+    "id": "Q0480",
+    "subject": "Logical Reasoning",
+    "topic": "Counting",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "What is 3 + 5?",
+    "options": [
+      "9",
+      "0",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 3,
+    "explanation": "3 + 5 = 8."
+  },
+  {
+    "id": "Q0481",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What day comes after Monday?",
+    "options": [
+      "Monday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tuesday comes after Monday."
+  },
+  {
+    "id": "Q0482",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What day comes after Wednesday?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thursday comes after Wednesday."
+  },
+  {
+    "id": "Q0483",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What day comes after Friday?",
+    "options": [
+      "Saturday",
+      "Monday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Saturday comes after Friday."
+  },
+  {
+    "id": "Q0484",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Easy",
+    "sourceType": "Original",
+    "question": "What day comes after Tuesday?",
+    "options": [
+      "Thursday",
+      "Wednesday",
+      "Tuesday",
+      "Monday"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wednesday comes after Tuesday."
+  },
+  {
+    "id": "Q0485",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What day comes after Thursday?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Monday"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Friday comes after Thursday."
+  },
+  {
+    "id": "Q0486",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What day comes after Tuesday?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wednesday comes after Tuesday."
+  },
+  {
+    "id": "Q0487",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Medium",
+    "sourceType": "Original",
+    "question": "What day comes after Thursday?",
+    "options": [
+      "Friday",
+      "Monday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Friday comes after Thursday."
+  },
+  {
+    "id": "Q0488",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What day comes after Monday?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tuesday comes after Monday."
+  },
+  {
+    "id": "Q0489",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What day comes after Wednesday?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thursday comes after Wednesday."
+  },
+  {
+    "id": "Q0490",
+    "subject": "Logical Reasoning",
+    "topic": "Sequence",
+    "difficulty": "Hard",
+    "sourceType": "Original",
+    "question": "What day comes after Friday?",
+    "options": [
+      "Monday",
+      "Saturday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Saturday comes after Friday."
+  },
+  {
+    "id": "Q0491",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Sam",
+      "Tom",
+      "They are the same height",
+      "Ben"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0492",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "They are the same height",
+      "Sam",
+      "Ben"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0493",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "They are the same height",
+      "Sam",
+      "Ben"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0494",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Easy",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "Ben",
+      "Sam",
+      "They are the same height"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0495",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Sam",
+      "Ben",
+      "Tom",
+      "They are the same height"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0496",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "They are the same height",
+      "Ben",
+      "Sam",
+      "Tom"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0497",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Medium",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "They are the same height",
+      "Sam",
+      "Ben"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0498",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "They are the same height",
+      "Ben",
+      "Sam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0499",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Tom",
+      "Ben",
+      "They are the same height",
+      "Sam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  },
+  {
+    "id": "Q0500",
+    "subject": "Logical Reasoning",
+    "topic": "Simple Logic",
+    "difficulty": "Hard",
+    "sourceType": "Past-paper-style",
+    "question": "Sam is taller than Ben. Ben is taller than Tom. Who is shortest?",
+    "options": [
+      "Sam",
+      "Tom",
+      "They are the same height",
+      "Ben"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+  }
+]

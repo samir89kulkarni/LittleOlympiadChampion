@@ -1,0 +1,501 @@
+id,subject,topic,difficulty,sourceType,question,options,correctAnswer,explanation
+Q0001,Maths,Addition,Easy,Original,What is 2 + 1?,"['1', '4', '6', '3']",3,Add 2 and 1: the total is 3.
+Q0002,Maths,Addition,Easy,Original,What is 4 + 7?,"['11', '9', '14', '12']",0,Add 4 and 7: the total is 11.
+Q0003,Maths,Addition,Easy,Original,What is 6 + 4?,"['13', '11', '10', '8']",2,Add 6 and 4: the total is 10.
+Q0004,Maths,Addition,Easy,Original,What is 8 + 1?,"['10', '7', '12', '9']",3,Add 8 and 1: the total is 9.
+Q0005,Maths,Addition,Medium,Original,What is 10 + 7?,"['15', '17', '20', '18']",1,Add 10 and 7: the total is 17.
+Q0006,Maths,Addition,Medium,Original,What is 13 + 7?,"['23', '21', '20', '18']",2,Add 13 and 7: the total is 20.
+Q0007,Maths,Addition,Medium,Original,What is 15 + 4?,"['19', '20', '17', '22']",0,Add 15 and 4: the total is 19.
+Q0008,Maths,Addition,Hard,Original,What is 17 + 1?,"['18', '21', '16', '19']",0,Add 17 and 1: the total is 18.
+Q0009,Maths,Addition,Hard,Original,What is 19 + 7?,"['29', '27', '24', '26']",3,Add 19 and 7: the total is 26.
+Q0010,Maths,Addition,Hard,Original,What is 21 + 4?,"['28', '26', '25', '23']",2,Add 21 and 4: the total is 25.
+Q0011,Maths,Subtraction,Easy,Past-paper-style,What is 15 - 1?,"['16', '13', '14', '15']",2,Take 1 away from 15. The answer is 14.
+Q0012,Maths,Subtraction,Easy,Past-paper-style,What is 17 - 5?,"['12', '14', '11', '13']",0,Take 5 away from 17. The answer is 12.
+Q0013,Maths,Subtraction,Easy,Past-paper-style,What is 19 - 9?,"['9', '11', '10', '12']",2,Take 9 away from 19. The answer is 10.
+Q0014,Maths,Subtraction,Easy,Past-paper-style,What is 21 - 4?,"['19', '16', '17', '18']",2,Take 4 away from 21. The answer is 17.
+Q0015,Maths,Subtraction,Medium,Past-paper-style,What is 23 - 8?,"['15', '14', '16', '17']",0,Take 8 away from 23. The answer is 15.
+Q0016,Maths,Subtraction,Medium,Past-paper-style,What is 26 - 5?,"['21', '23', '20', '22']",0,Take 5 away from 26. The answer is 21.
+Q0017,Maths,Subtraction,Medium,Past-paper-style,What is 28 - 9?,"['18', '20', '21', '19']",3,Take 9 away from 28. The answer is 19.
+Q0018,Maths,Subtraction,Hard,Past-paper-style,What is 30 - 4?,"['28', '26', '25', '27']",1,Take 4 away from 30. The answer is 26.
+Q0019,Maths,Subtraction,Hard,Past-paper-style,What is 32 - 8?,"['24', '23', '26', '25']",0,Take 8 away from 32. The answer is 24.
+Q0020,Maths,Subtraction,Hard,Past-paper-style,What is 34 - 3?,"['31', '33', '32', '30']",0,Take 3 away from 34. The answer is 31.
+Q0021,Maths,Number Sense,Easy,Original,Which number comes just after 10?,"['9', '13', '12', '11']",3,The number after 10 is 11.
+Q0022,Maths,Number Sense,Easy,Original,Which number comes just after 14?,"['13', '17', '16', '15']",3,The number after 14 is 15.
+Q0023,Maths,Number Sense,Easy,Original,Which number comes just after 18?,"['21', '17', '20', '19']",3,The number after 18 is 19.
+Q0024,Maths,Number Sense,Easy,Original,Which number comes just after 22?,"['21', '25', '23', '24']",2,The number after 22 is 23.
+Q0025,Maths,Number Sense,Medium,Original,Which number comes just after 26?,"['27', '29', '25', '28']",0,The number after 26 is 27.
+Q0026,Maths,Number Sense,Medium,Original,Which number comes just after 32?,"['31', '33', '34', '35']",1,The number after 32 is 33.
+Q0027,Maths,Number Sense,Medium,Original,Which number comes just after 36?,"['37', '39', '38', '35']",0,The number after 36 is 37.
+Q0028,Maths,Number Sense,Hard,Original,Which number comes just after 40?,"['41', '39', '43', '42']",0,The number after 40 is 41.
+Q0029,Maths,Number Sense,Hard,Original,Which number comes just after 44?,"['43', '45', '47', '46']",1,The number after 44 is 45.
+Q0030,Maths,Number Sense,Hard,Original,Which number comes just after 48?,"['49', '51', '47', '50']",0,The number after 48 is 49.
+Q0031,Maths,Place Value,Easy,Past-paper-style,"In the number 11, how many tens are there?","['2', '0', '1', 'None of these']",2,The tens digit in 11 is 1.
+Q0032,Maths,Place Value,Easy,Past-paper-style,"In the number 15, how many tens are there?","['2', '0', '1', '5']",2,The tens digit in 15 is 1.
+Q0033,Maths,Place Value,Easy,Past-paper-style,"In the number 19, how many tens are there?","['0', '1', '2', '9']",1,The tens digit in 19 is 1.
+Q0034,Maths,Place Value,Easy,Past-paper-style,"In the number 23, how many tens are there?","['2', '3', 'None of these', '0']",0,The tens digit in 23 is 2.
+Q0035,Maths,Place Value,Medium,Past-paper-style,"In the number 27, how many tens are there?","['3', '0', '2', '7']",2,The tens digit in 27 is 2.
+Q0036,Maths,Place Value,Medium,Past-paper-style,"In the number 33, how many tens are there?","['4', '0', 'None of these', '3']",3,The tens digit in 33 is 3.
+Q0037,Maths,Place Value,Medium,Past-paper-style,"In the number 37, how many tens are there?","['4', '7', '0', '3']",3,The tens digit in 37 is 3.
+Q0038,Maths,Place Value,Hard,Past-paper-style,"In the number 41, how many tens are there?","['5', '1', '0', '4']",3,The tens digit in 41 is 4.
+Q0039,Maths,Place Value,Hard,Past-paper-style,"In the number 45, how many tens are there?","['None of these', '0', '4', '5']",2,The tens digit in 45 is 4.
+Q0040,Maths,Place Value,Hard,Past-paper-style,"In the number 49, how many tens are there?","['5', '0', '9', '4']",3,The tens digit in 49 is 4.
+Q0041,Maths,Shapes,Easy,Original,How many sides does a triangle have?,"['2', '4', '5', '3']",3,A triangle has 3 sides.
+Q0042,Maths,Shapes,Easy,Original,How many sides does a rectangle have?,"['5', '4', '3', '6']",1,A rectangle has 4 sides.
+Q0043,Maths,Shapes,Easy,Original,How many sides does a hexagon have?,"['5', '6', '8', '7']",1,A hexagon has 6 sides.
+Q0044,Maths,Shapes,Easy,Original,How many sides does a square have?,"['6', '4', '5', '3']",1,A square has 4 sides.
+Q0045,Maths,Shapes,Medium,Original,How many sides does a pentagon have?,"['7', '6', '5', '4']",2,A pentagon has 5 sides.
+Q0046,Maths,Shapes,Medium,Original,How many sides does a square have?,"['5', '6', '3', '4']",3,A square has 4 sides.
+Q0047,Maths,Shapes,Medium,Original,How many sides does a pentagon have?,"['5', '4', '7', '6']",0,A pentagon has 5 sides.
+Q0048,Maths,Shapes,Hard,Original,How many sides does a triangle have?,"['5', '4', '3', '2']",2,A triangle has 3 sides.
+Q0049,Maths,Shapes,Hard,Original,How many sides does a rectangle have?,"['3', '4', '5', '6']",1,A rectangle has 4 sides.
+Q0050,Maths,Shapes,Hard,Original,How many sides does a hexagon have?,"['7', '8', '5', '6']",3,A hexagon has 6 sides.
+Q0051,Maths,Patterns,Easy,Past-paper-style,"What comes next: 1, 3, 5, 7, __?","['10', '11', '7', '9']",3,"The pattern adds 2 each time, so the next number is 9."
+Q0052,Maths,Patterns,Easy,Past-paper-style,"What comes next: 3, 7, 11, 15, __?","['20', '23', '19', '15']",2,"The pattern adds 4 each time, so the next number is 19."
+Q0053,Maths,Patterns,Easy,Past-paper-style,"What comes next: 5, 8, 11, 14, __?","['14', '17', '20', '18']",1,"The pattern adds 3 each time, so the next number is 17."
+Q0054,Maths,Patterns,Easy,Past-paper-style,"What comes next: 7, 9, 11, 13, __?","['13', '16', '15', '17']",2,"The pattern adds 2 each time, so the next number is 15."
+Q0055,Maths,Patterns,Medium,Past-paper-style,"What comes next: 1, 5, 9, 13, __?","['18', '21', '17', '13']",2,"The pattern adds 4 each time, so the next number is 17."
+Q0056,Maths,Patterns,Medium,Past-paper-style,"What comes next: 4, 8, 12, 16, __?","['21', '16', '20', '24']",2,"The pattern adds 4 each time, so the next number is 20."
+Q0057,Maths,Patterns,Medium,Past-paper-style,"What comes next: 6, 9, 12, 15, __?","['19', '18', '15', '21']",1,"The pattern adds 3 each time, so the next number is 18."
+Q0058,Maths,Patterns,Hard,Past-paper-style,"What comes next: 8, 10, 12, 14, __?","['17', '14', '18', '16']",3,"The pattern adds 2 each time, so the next number is 16."
+Q0059,Maths,Patterns,Hard,Past-paper-style,"What comes next: 2, 6, 10, 14, __?","['14', '22', '18', '19']",2,"The pattern adds 4 each time, so the next number is 18."
+Q0060,Maths,Patterns,Hard,Past-paper-style,"What comes next: 4, 7, 10, 13, __?","['17', '19', '13', '16']",3,"The pattern adds 3 each time, so the next number is 16."
+Q0061,Maths,Word Problems,Easy,Original,Ravi has 2 pencils. He gets 3 more. How many does he have now?,"['6', '4', '5', '1']",2,2 + 3 = 5.
+Q0062,Maths,Word Problems,Easy,Original,Ravi has 4 balls. He gets 3 more. How many does he have now?,"['3', '8', '6', '7']",3,4 + 3 = 7.
+Q0063,Maths,Word Problems,Easy,Original,Ravi has 6 books. He gets 3 more. How many does he have now?,"['5', '8', '10', '9']",3,6 + 3 = 9.
+Q0064,Maths,Word Problems,Easy,Original,Ravi has 8 apples. He gets 3 more. How many does he have now?,"['10', '12', '11', '7']",2,8 + 3 = 11.
+Q0065,Maths,Word Problems,Medium,Original,Ravi has 10 stars. He gets 3 more. How many does he have now?,"['12', '13', '14', '9']",1,10 + 3 = 13.
+Q0066,Maths,Word Problems,Medium,Original,Ravi has 4 apples. He gets 3 more. How many does he have now?,"['3', '7', '6', '8']",1,4 + 3 = 7.
+Q0067,Maths,Word Problems,Medium,Original,Ravi has 6 stars. He gets 3 more. How many does he have now?,"['8', '9', '10', '5']",1,6 + 3 = 9.
+Q0068,Maths,Word Problems,Hard,Original,Ravi has 8 pencils. He gets 3 more. How many does he have now?,"['10', '11', '12', '7']",1,8 + 3 = 11.
+Q0069,Maths,Word Problems,Hard,Original,Ravi has 10 balls. He gets 3 more. How many does he have now?,"['13', '14', '12', '9']",0,10 + 3 = 13.
+Q0070,Maths,Word Problems,Hard,Original,Ravi has 3 books. He gets 3 more. How many does he have now?,"['5', '7', '2', '6']",3,3 + 3 = 6.
+Q0071,Maths,Time,Easy,Past-paper-style,How many minutes are in 1 groups of 5 minutes?,"['10', '15', '5', '0']",2,1 groups of 5 minutes make 5 minutes.
+Q0072,Maths,Time,Easy,Past-paper-style,How many minutes are in 3 groups of 5 minutes?,"['20', '25', '15', '10']",2,3 groups of 5 minutes make 15 minutes.
+Q0073,Maths,Time,Easy,Past-paper-style,How many minutes are in 5 groups of 5 minutes?,"['30', '20', '25', '35']",2,5 groups of 5 minutes make 25 minutes.
+Q0074,Maths,Time,Easy,Past-paper-style,How many minutes are in 7 groups of 5 minutes?,"['45', '40', '30', '35']",3,7 groups of 5 minutes make 35 minutes.
+Q0075,Maths,Time,Medium,Past-paper-style,How many minutes are in 9 groups of 5 minutes?,"['50', '55', '40', '45']",3,9 groups of 5 minutes make 45 minutes.
+Q0076,Maths,Time,Medium,Past-paper-style,How many minutes are in 2 groups of 5 minutes?,"['15', '20', '10', '5']",2,2 groups of 5 minutes make 10 minutes.
+Q0077,Maths,Time,Medium,Past-paper-style,How many minutes are in 4 groups of 5 minutes?,"['30', '25', '20', '15']",2,4 groups of 5 minutes make 20 minutes.
+Q0078,Maths,Time,Hard,Past-paper-style,How many minutes are in 6 groups of 5 minutes?,"['25', '30', '35', '40']",1,6 groups of 5 minutes make 30 minutes.
+Q0079,Maths,Time,Hard,Past-paper-style,How many minutes are in 8 groups of 5 minutes?,"['45', '35', '40', '50']",2,8 groups of 5 minutes make 40 minutes.
+Q0080,Maths,Time,Hard,Past-paper-style,How many minutes are in 10 groups of 5 minutes?,"['55', '60', '45', '50']",3,10 groups of 5 minutes make 50 minutes.
+Q0081,Maths,Measurement,Easy,Original,Which unit is best for measuring a pencil's length?,"['centimetres', 'litres', 'kilograms', 'hours']",0,Centimetres measure length.
+Q0082,Maths,Measurement,Easy,Original,Which unit is best for measuring a pencil's length?,"['hours', 'kilograms', 'centimetres', 'litres']",2,Centimetres measure length.
+Q0083,Maths,Measurement,Easy,Original,Which unit is best for measuring a pencil's length?,"['hours', 'centimetres', 'kilograms', 'litres']",1,Centimetres measure length.
+Q0084,Maths,Measurement,Easy,Original,Which unit is best for measuring a pencil's length?,"['centimetres', 'hours', 'kilograms', 'litres']",0,Centimetres measure length.
+Q0085,Maths,Measurement,Medium,Original,Which unit is best for measuring a pencil's length?,"['hours', 'litres', 'centimetres', 'kilograms']",2,Centimetres measure length.
+Q0086,Maths,Measurement,Medium,Original,Which unit is best for measuring a pencil's length?,"['hours', 'litres', 'kilograms', 'centimetres']",3,Centimetres measure length.
+Q0087,Maths,Measurement,Medium,Original,Which unit is best for measuring a pencil's length?,"['kilograms', 'hours', 'litres', 'centimetres']",3,Centimetres measure length.
+Q0088,Maths,Measurement,Hard,Original,Which unit is best for measuring a pencil's length?,"['centimetres', 'litres', 'kilograms', 'hours']",0,Centimetres measure length.
+Q0089,Maths,Measurement,Hard,Original,Which unit is best for measuring a pencil's length?,"['litres', 'centimetres', 'kilograms', 'hours']",1,Centimetres measure length.
+Q0090,Maths,Measurement,Hard,Original,Which unit is best for measuring a pencil's length?,"['litres', 'hours', 'centimetres', 'kilograms']",2,Centimetres measure length.
+Q0091,Maths,Fractions,Easy,Past-paper-style,A pizza is cut into 2 equal pieces. What is one piece called?,"['two whole pizzas', 'one metre', 'one-2th', 'the whole pizza']",2,One of 2 equal pieces is one-2th.
+Q0092,Maths,Fractions,Easy,Past-paper-style,A pizza is cut into 4 equal pieces. What is one piece called?,"['one-4th', 'the whole pizza', 'two whole pizzas', 'one metre']",0,One of 4 equal pieces is one-4th.
+Q0093,Maths,Fractions,Easy,Past-paper-style,A pizza is cut into 3 equal pieces. What is one piece called?,"['the whole pizza', 'two whole pizzas', 'one metre', 'one-3th']",3,One of 3 equal pieces is one-3th.
+Q0094,Maths,Fractions,Easy,Past-paper-style,A pizza is cut into 2 equal pieces. What is one piece called?,"['the whole pizza', 'one-2th', 'two whole pizzas', 'one metre']",1,One of 2 equal pieces is one-2th.
+Q0095,Maths,Fractions,Medium,Past-paper-style,A pizza is cut into 4 equal pieces. What is one piece called?,"['two whole pizzas', 'one-4th', 'one metre', 'the whole pizza']",1,One of 4 equal pieces is one-4th.
+Q0096,Maths,Fractions,Medium,Past-paper-style,A pizza is cut into 4 equal pieces. What is one piece called?,"['one metre', 'two whole pizzas', 'one-4th', 'the whole pizza']",2,One of 4 equal pieces is one-4th.
+Q0097,Maths,Fractions,Medium,Past-paper-style,A pizza is cut into 3 equal pieces. What is one piece called?,"['one metre', 'one-3th', 'the whole pizza', 'two whole pizzas']",1,One of 3 equal pieces is one-3th.
+Q0098,Maths,Fractions,Hard,Past-paper-style,A pizza is cut into 2 equal pieces. What is one piece called?,"['one metre', 'two whole pizzas', 'one-2th', 'the whole pizza']",2,One of 2 equal pieces is one-2th.
+Q0099,Maths,Fractions,Hard,Past-paper-style,A pizza is cut into 4 equal pieces. What is one piece called?,"['two whole pizzas', 'one-4th', 'the whole pizza', 'one metre']",1,One of 4 equal pieces is one-4th.
+Q0100,Maths,Fractions,Hard,Past-paper-style,A pizza is cut into 3 equal pieces. What is one piece called?,"['the whole pizza', 'one metre', 'two whole pizzas', 'one-3th']",3,One of 3 equal pieces is one-3th.
+Q0101,English,Opposites,Easy,Original,Choose the opposite of 'big'.,"['small', 'big', 'bright', 'soft']",0,'small' is the opposite of 'big'.
+Q0102,English,Opposites,Easy,Original,Choose the opposite of 'happy'.,"['sad', 'bright', 'soft', 'happy']",0,'sad' is the opposite of 'happy'.
+Q0103,English,Opposites,Easy,Original,Choose the opposite of 'day'.,"['day', 'soft', 'night', 'bright']",2,'night' is the opposite of 'day'.
+Q0104,English,Opposites,Easy,Original,Choose the opposite of 'open'.,"['closed', 'open', 'soft', 'bright']",0,'closed' is the opposite of 'open'.
+Q0105,English,Opposites,Medium,Original,Choose the opposite of 'near'.,"['far', 'bright', 'soft', 'near']",0,'far' is the opposite of 'near'.
+Q0106,English,Opposites,Medium,Original,Choose the opposite of 'hot'.,"['soft', 'hot', 'cold', 'bright']",2,'cold' is the opposite of 'hot'.
+Q0107,English,Opposites,Medium,Original,Choose the opposite of 'fast'.,"['slow', 'bright', 'soft', 'fast']",0,'slow' is the opposite of 'fast'.
+Q0108,English,Opposites,Hard,Original,Choose the opposite of 'up'.,"['soft', 'up', 'down', 'bright']",2,'down' is the opposite of 'up'.
+Q0109,English,Opposites,Hard,Original,Choose the opposite of 'wet'.,"['soft', 'wet', 'dry', 'bright']",2,'dry' is the opposite of 'wet'.
+Q0110,English,Opposites,Hard,Original,Choose the opposite of 'clean'.,"['bright', 'soft', 'clean', 'dirty']",3,'dirty' is the opposite of 'clean'.
+Q0111,English,Nouns,Easy,Past-paper-style,Which word is a naming word (noun)?,"['quickly', 'beautiful', 'school', 'jump']",2,"'school' names a person, place, thing, or animal."
+Q0112,English,Nouns,Easy,Past-paper-style,Which word is a naming word (noun)?,"['teacher', 'beautiful', 'quickly', 'jump']",0,"'teacher' names a person, place, thing, or animal."
+Q0113,English,Nouns,Easy,Past-paper-style,Which word is a naming word (noun)?,"['quickly', 'bird', 'beautiful', 'jump']",1,"'bird' names a person, place, thing, or animal."
+Q0114,English,Nouns,Easy,Past-paper-style,Which word is a naming word (noun)?,"['quickly', 'jump', 'mother', 'beautiful']",2,"'mother' names a person, place, thing, or animal."
+Q0115,English,Nouns,Medium,Past-paper-style,Which word is a naming word (noun)?,"['chair', 'jump', 'quickly', 'beautiful']",0,"'chair' names a person, place, thing, or animal."
+Q0116,English,Nouns,Medium,Past-paper-style,Which word is a naming word (noun)?,"['beautiful', 'quickly', 'jump', 'garden']",3,"'garden' names a person, place, thing, or animal."
+Q0117,English,Nouns,Medium,Past-paper-style,Which word is a naming word (noun)?,"['jump', 'pencil', 'quickly', 'beautiful']",1,"'pencil' names a person, place, thing, or animal."
+Q0118,English,Nouns,Hard,Past-paper-style,Which word is a naming word (noun)?,"['market', 'jump', 'quickly', 'beautiful']",0,"'market' names a person, place, thing, or animal."
+Q0119,English,Nouns,Hard,Past-paper-style,Which word is a naming word (noun)?,"['river', 'jump', 'beautiful', 'quickly']",0,"'river' names a person, place, thing, or animal."
+Q0120,English,Nouns,Hard,Past-paper-style,Which word is a naming word (noun)?,"['beautiful', 'quickly', 'jump', 'doctor']",3,"'doctor' names a person, place, thing, or animal."
+Q0121,English,Grammar,Easy,Original,Fill in the blank: I ___ ready.,"['are', 'am', 'be', 'is']",1,We say 'I am ready.'
+Q0122,English,Grammar,Easy,Original,Fill in the blank: He ___ ready.,"['am', 'be', 'are', 'is']",3,We say 'He is ready.'
+Q0123,English,Grammar,Easy,Original,Fill in the blank: We ___ ready.,"['am', 'is', 'are', 'be']",2,We say 'We are ready.'
+Q0124,English,Grammar,Easy,Original,Fill in the blank: I ___ ready.,"['is', 'am', 'be', 'are']",1,We say 'I am ready.'
+Q0125,English,Grammar,Medium,Original,Fill in the blank: He ___ ready.,"['are', 'be', 'am', 'is']",3,We say 'He is ready.'
+Q0126,English,Grammar,Medium,Original,Fill in the blank: They ___ ready.,"['am', 'be', 'is', 'are']",3,We say 'They are ready.'
+Q0127,English,Grammar,Medium,Original,Fill in the blank: You ___ ready.,"['is', 'are', 'am', 'be']",1,We say 'You are ready.'
+Q0128,English,Grammar,Hard,Original,Fill in the blank: She ___ ready.,"['are', 'be', 'am', 'is']",3,We say 'She is ready.'
+Q0129,English,Grammar,Hard,Original,Fill in the blank: They ___ ready.,"['is', 'are', 'be', 'am']",1,We say 'They are ready.'
+Q0130,English,Grammar,Hard,Original,Fill in the blank: You ___ ready.,"['am', 'are', 'is', 'be']",1,We say 'You are ready.'
+Q0131,English,Plurals,Easy,Past-paper-style,What is the plural of 'cat'?,"['caties', ""cat's"", 'cates', 'cats']",3,Add -s: cat becomes cats.
+Q0132,English,Plurals,Easy,Past-paper-style,What is the plural of 'book'?,"[""book's"", 'bookes', 'bookies', 'books']",3,Add -s: book becomes books.
+Q0133,English,Plurals,Easy,Past-paper-style,What is the plural of 'dog'?,"['dogs', 'dogies', 'doges', ""dog's""]",0,Add -s: dog becomes dogs.
+Q0134,English,Plurals,Easy,Past-paper-style,What is the plural of 'tree'?,"['treees', ""tree's"", 'trees', 'treeies']",2,Add -s: tree becomes trees.
+Q0135,English,Plurals,Medium,Past-paper-style,What is the plural of 'toy'?,"['toys', 'toyies', 'toyes', ""toy's""]",0,Add -s: toy becomes toys.
+Q0136,English,Plurals,Medium,Past-paper-style,What is the plural of 'bus'?,"['buses', 'buss', ""bus's"", 'busies']",1,Add -s: bus becomes buss.
+Q0137,English,Plurals,Medium,Past-paper-style,What is the plural of 'cup'?,"['cupies', ""cup's"", 'cupes', 'cups']",3,Add -s: cup becomes cups.
+Q0138,English,Plurals,Hard,Past-paper-style,What is the plural of 'pen'?,"[""pen's"", 'penies', 'pens', 'penes']",2,Add -s: pen becomes pens.
+Q0139,English,Plurals,Hard,Past-paper-style,What is the plural of 'star'?,"['stars', 'stares', 'staries', ""star's""]",0,Add -s: star becomes stars.
+Q0140,English,Plurals,Hard,Past-paper-style,What is the plural of 'apple'?,"['appleies', ""apple's"", 'applees', 'apples']",3,Add -s: apple becomes apples.
+Q0141,English,Spelling,Easy,Original,Choose the correctly spelled word.,"['appl', 'apple', 'Applex', 'applee']",1,The correct spelling is apple.
+Q0142,English,Spelling,Easy,Original,Choose the correctly spelled word.,"['frien', 'friend', 'Friendx', 'friende']",1,The correct spelling is friend.
+Q0143,English,Spelling,Easy,Original,Choose the correctly spelled word.,"['Waterx', 'water', 'wate', 'watere']",1,The correct spelling is water.
+Q0144,English,Spelling,Easy,Original,Choose the correctly spelled word.,"['Plantx', 'plant', 'plante', 'plan']",1,The correct spelling is plant.
+Q0145,English,Spelling,Medium,Original,Choose the correctly spelled word.,"['Rabbitx', 'rabbite', 'rabbi', 'rabbit']",3,The correct spelling is rabbit.
+Q0146,English,Spelling,Medium,Original,Choose the correctly spelled word.,"['schoole', 'Schoolx', 'schoo', 'school']",3,The correct spelling is school.
+Q0147,English,Spelling,Medium,Original,Choose the correctly spelled word.,"['tiger', 'tige', 'tigere', 'Tigerx']",0,The correct spelling is tiger.
+Q0148,English,Spelling,Hard,Original,Choose the correctly spelled word.,"['housee', 'hous', 'house', 'Housex']",2,The correct spelling is house.
+Q0149,English,Spelling,Hard,Original,Choose the correctly spelled word.,"['yellowe', 'Yellowx', 'yello', 'yellow']",3,The correct spelling is yellow.
+Q0150,English,Spelling,Hard,Original,Choose the correctly spelled word.,"['flowe', 'flower', 'Flowerx', 'flowere']",1,The correct spelling is flower.
+Q0151,English,Articles,Easy,Past-paper-style,Fill in the blank: I see ___ orange.,"['a', 'are', 'thee', 'an']",3,Use 'an' in this sentence.
+Q0152,English,Articles,Easy,Past-paper-style,Fill in the blank: I see ___ ice cream.,"['an', 'a', 'thee', 'are']",0,Use 'an' in this sentence.
+Q0153,English,Articles,Easy,Past-paper-style,Fill in the blank: I see ___ kite.,"['are', 'thee', 'an', 'a']",3,Use 'a' in this sentence.
+Q0154,English,Articles,Easy,Past-paper-style,Fill in the blank: I see ___ orange.,"['a', 'thee', 'are', 'an']",3,Use 'an' in this sentence.
+Q0155,English,Articles,Medium,Past-paper-style,Fill in the blank: I see ___ ice cream.,"['thee', 'an', 'a', 'are']",1,Use 'an' in this sentence.
+Q0156,English,Articles,Medium,Past-paper-style,Fill in the blank: I see ___ book.,"['a', 'an', 'are', 'thee']",0,Use 'a' in this sentence.
+Q0157,English,Articles,Medium,Past-paper-style,Fill in the blank: I see ___ elephant.,"['an', 'are', 'a', 'thee']",0,Use 'an' in this sentence.
+Q0158,English,Articles,Hard,Past-paper-style,Fill in the blank: I see ___ umbrella.,"['thee', 'are', 'a', 'an']",3,Use 'an' in this sentence.
+Q0159,English,Articles,Hard,Past-paper-style,Fill in the blank: I see ___ book.,"['thee', 'are', 'a', 'an']",2,Use 'a' in this sentence.
+Q0160,English,Articles,Hard,Past-paper-style,Fill in the blank: I see ___ elephant.,"['an', 'a', 'thee', 'are']",0,Use 'an' in this sentence.
+Q0161,English,Rhyming Words,Easy,Original,Which word rhymes with 'cat'?,"['fish', 'dog', 'cup', 'hat']",3,'cat' and 'hat' rhyme.
+Q0162,English,Rhyming Words,Easy,Original,Which word rhymes with 'cake'?,"['dog', 'cup', 'lake', 'fish']",2,'cake' and 'lake' rhyme.
+Q0163,English,Rhyming Words,Easy,Original,Which word rhymes with 'light'?,"['cup', 'dog', 'fish', 'night']",3,'light' and 'night' rhyme.
+Q0164,English,Rhyming Words,Easy,Original,Which word rhymes with 'bell'?,"['shell', 'dog', 'fish', 'cup']",0,'bell' and 'shell' rhyme.
+Q0165,English,Rhyming Words,Medium,Original,Which word rhymes with 'blue'?,"['true', 'fish', 'cup', 'dog']",0,'blue' and 'true' rhyme.
+Q0166,English,Rhyming Words,Medium,Original,Which word rhymes with 'sun'?,"['fish', 'cup', 'dog', 'fun']",3,'sun' and 'fun' rhyme.
+Q0167,English,Rhyming Words,Medium,Original,Which word rhymes with 'bee'?,"['tree', 'cup', 'fish', 'dog']",0,'bee' and 'tree' rhyme.
+Q0168,English,Rhyming Words,Hard,Original,Which word rhymes with 'log'?,"['frog', 'cup', 'dog', 'fish']",0,'log' and 'frog' rhyme.
+Q0169,English,Rhyming Words,Hard,Original,Which word rhymes with 'fox'?,"['dog', 'fish', 'cup', 'box']",3,'fox' and 'box' rhyme.
+Q0170,English,Rhyming Words,Hard,Original,Which word rhymes with 'day'?,"['cup', 'dog', 'fish', 'play']",3,'day' and 'play' rhyme.
+Q0171,English,Prepositions,Easy,Past-paper-style,The bird is ___ the nest.,"['under', 'behind', 'on', 'in']",3,'in' tells where the object is.
+Q0172,English,Prepositions,Easy,Past-paper-style,The book is ___ the desk.,"['behind', 'under', 'on', 'in']",2,'on' tells where the object is.
+Q0173,English,Prepositions,Easy,Past-paper-style,The bird is ___ the nest.,"['under', 'on', 'in', 'behind']",2,'in' tells where the object is.
+Q0174,English,Prepositions,Easy,Past-paper-style,The book is ___ the desk.,"['in', 'under', 'on', 'behind']",2,'on' tells where the object is.
+Q0175,English,Prepositions,Medium,Past-paper-style,The bird is ___ the nest.,"['in', 'under', 'on', 'behind']",0,'in' tells where the object is.
+Q0176,English,Prepositions,Medium,Past-paper-style,The cat is ___ the box.,"['inside', 'under', 'in', 'on']",0,'inside' tells where the object is.
+Q0177,English,Prepositions,Medium,Past-paper-style,The ball is ___ the table.,"['in', 'on', 'behind', 'under']",3,'under' tells where the object is.
+Q0178,English,Prepositions,Hard,Past-paper-style,The cat is ___ the box.,"['inside', 'under', 'on', 'in']",0,'inside' tells where the object is.
+Q0179,English,Prepositions,Hard,Past-paper-style,The ball is ___ the table.,"['in', 'on', 'behind', 'under']",3,'under' tells where the object is.
+Q0180,English,Prepositions,Hard,Past-paper-style,The cat is ___ the box.,"['in', 'on', 'inside', 'under']",2,'inside' tells where the object is.
+Q0181,English,Sentences,Easy,Original,Choose the correctly written sentence.,"['I like mangoes.', 'i like mangoes.', 'None of these', 'I like mangoes']",0,A sentence begins with a capital letter and ends with punctuation.
+Q0182,English,Sentences,Easy,Original,Choose the correctly written sentence.,"['The sun is hot.', 'The sun is hot', 'The sun are hot.', 'the sun is hot.']",0,A sentence begins with a capital letter and ends with punctuation.
+Q0183,English,Sentences,Easy,Original,Choose the correctly written sentence.,"['This is my bag', 'This are my bag.', 'This is my bag.', 'this is my bag.']",2,A sentence begins with a capital letter and ends with punctuation.
+Q0184,English,Sentences,Easy,Original,Choose the correctly written sentence.,"['She is my friend.', 'she is my friend.', 'She are my friend.', 'She is my friend']",0,A sentence begins with a capital letter and ends with punctuation.
+Q0185,English,Sentences,Medium,Original,Choose the correctly written sentence.,"['We play together', 'we play together.', 'None of these', 'We play together.']",3,A sentence begins with a capital letter and ends with punctuation.
+Q0186,English,Sentences,Medium,Original,Choose the correctly written sentence.,"['she is my friend.', 'She are my friend.', 'She is my friend', 'She is my friend.']",3,A sentence begins with a capital letter and ends with punctuation.
+Q0187,English,Sentences,Medium,Original,Choose the correctly written sentence.,"['We play together.', 'we play together.', 'None of these', 'We play together']",0,A sentence begins with a capital letter and ends with punctuation.
+Q0188,English,Sentences,Hard,Original,Choose the correctly written sentence.,"['i like mangoes.', 'None of these', 'I like mangoes', 'I like mangoes.']",3,A sentence begins with a capital letter and ends with punctuation.
+Q0189,English,Sentences,Hard,Original,Choose the correctly written sentence.,"['The sun are hot.', 'The sun is hot', 'The sun is hot.', 'the sun is hot.']",2,A sentence begins with a capital letter and ends with punctuation.
+Q0190,English,Sentences,Hard,Original,Choose the correctly written sentence.,"['This is my bag.', 'this is my bag.', 'This are my bag.', 'This is my bag']",0,A sentence begins with a capital letter and ends with punctuation.
+Q0191,English,Punctuation,Easy,Past-paper-style,Which mark usually ends a question?,"['Exclamation mark (!)', 'Full stop (.)', 'Question mark (?)', 'Comma (,)']",2,A question usually ends with a question mark.
+Q0192,English,Punctuation,Easy,Past-paper-style,Which mark usually ends a question?,"['Question mark (?)', 'Full stop (.)', 'Comma (,)', 'Exclamation mark (!)']",0,A question usually ends with a question mark.
+Q0193,English,Punctuation,Easy,Past-paper-style,Which mark usually ends a question?,"['Full stop (.)', 'Comma (,)', 'Exclamation mark (!)', 'Question mark (?)']",3,A question usually ends with a question mark.
+Q0194,English,Punctuation,Easy,Past-paper-style,Which mark usually ends a question?,"['Question mark (?)', 'Full stop (.)', 'Exclamation mark (!)', 'Comma (,)']",0,A question usually ends with a question mark.
+Q0195,English,Punctuation,Medium,Past-paper-style,Which mark usually ends a question?,"['Question mark (?)', 'Comma (,)', 'Exclamation mark (!)', 'Full stop (.)']",0,A question usually ends with a question mark.
+Q0196,English,Punctuation,Medium,Past-paper-style,Which mark usually ends a question?,"['Question mark (?)', 'Exclamation mark (!)', 'Comma (,)', 'Full stop (.)']",0,A question usually ends with a question mark.
+Q0197,English,Punctuation,Medium,Past-paper-style,Which mark usually ends a question?,"['Exclamation mark (!)', 'Full stop (.)', 'Question mark (?)', 'Comma (,)']",2,A question usually ends with a question mark.
+Q0198,English,Punctuation,Hard,Past-paper-style,Which mark usually ends a question?,"['Comma (,)', 'Full stop (.)', 'Question mark (?)', 'Exclamation mark (!)']",2,A question usually ends with a question mark.
+Q0199,English,Punctuation,Hard,Past-paper-style,Which mark usually ends a question?,"['Full stop (.)', 'Exclamation mark (!)', 'Comma (,)', 'Question mark (?)']",3,A question usually ends with a question mark.
+Q0200,English,Punctuation,Hard,Past-paper-style,Which mark usually ends a question?,"['Question mark (?)', 'Full stop (.)', 'Comma (,)', 'Exclamation mark (!)']",0,A question usually ends with a question mark.
+Q0201,Science,Plants,Easy,Original,Which part of a plant usually grows under the ground?,"['Roots', 'Flower', 'Leaf', 'Fruit']",0,Roots grow in soil and take in water.
+Q0202,Science,Plants,Easy,Original,Which is true about plants?,"['Roots', 'Leaf', 'Fruit', 'Flower']",0,Roots grow in soil and take in water.
+Q0203,Science,Plants,Easy,Original,Which part of a plant usually grows under the ground?,"['Roots', 'Leaf', 'Flower', 'Fruit']",0,Roots grow in soil and take in water.
+Q0204,Science,Plants,Easy,Original,Which is true about plants?,"['Roots', 'Flower', 'Fruit', 'Leaf']",0,Roots grow in soil and take in water.
+Q0205,Science,Plants,Medium,Original,Which part of a plant usually grows under the ground?,"['Flower', 'Leaf', 'Fruit', 'Roots']",3,Roots grow in soil and take in water.
+Q0206,Science,Plants,Medium,Past-paper-style,Select the best answer: Which part of a plant usually grows under the ground?,"['Flower', 'Roots', 'Fruit', 'Leaf']",1,Roots grow in soil and take in water.
+Q0207,Science,Plants,Medium,Past-paper-style,Choose the correct answer about plants.,"['Fruit', 'Leaf', 'Flower', 'Roots']",3,Roots grow in soil and take in water.
+Q0208,Science,Plants,Hard,Past-paper-style,Select the best answer: Which part of a plant usually grows under the ground?,"['Roots', 'Fruit', 'Leaf', 'Flower']",0,Roots grow in soil and take in water.
+Q0209,Science,Plants,Hard,Past-paper-style,Choose the correct answer about plants.,"['Fruit', 'Flower', 'Roots', 'Leaf']",2,Roots grow in soil and take in water.
+Q0210,Science,Plants,Hard,Past-paper-style,Select the best answer: Which part of a plant usually grows under the ground?,"['Flower', 'Fruit', 'Roots', 'Leaf']",2,Roots grow in soil and take in water.
+Q0211,Science,Animals,Easy,Original,Which animal commonly gives us milk?,"['Cow', 'Tiger', 'Lion', 'Fox']",0,Cows are commonly kept for milk.
+Q0212,Science,Animals,Easy,Original,Which is true about animals?,"['Fox', 'Lion', 'Cow', 'Tiger']",2,Cows are commonly kept for milk.
+Q0213,Science,Animals,Easy,Original,Which animal commonly gives us milk?,"['Tiger', 'Lion', 'Fox', 'Cow']",3,Cows are commonly kept for milk.
+Q0214,Science,Animals,Easy,Original,Which is true about animals?,"['Lion', 'Tiger', 'Cow', 'Fox']",2,Cows are commonly kept for milk.
+Q0215,Science,Animals,Medium,Original,Which animal commonly gives us milk?,"['Tiger', 'Fox', 'Lion', 'Cow']",3,Cows are commonly kept for milk.
+Q0216,Science,Animals,Medium,Past-paper-style,Select the best answer: Which animal commonly gives us milk?,"['Cow', 'Fox', 'Tiger', 'Lion']",0,Cows are commonly kept for milk.
+Q0217,Science,Animals,Medium,Past-paper-style,Choose the correct answer about animals.,"['Lion', 'Fox', 'Tiger', 'Cow']",3,Cows are commonly kept for milk.
+Q0218,Science,Animals,Hard,Past-paper-style,Select the best answer: Which animal commonly gives us milk?,"['Tiger', 'Lion', 'Cow', 'Fox']",2,Cows are commonly kept for milk.
+Q0219,Science,Animals,Hard,Past-paper-style,Choose the correct answer about animals.,"['Fox', 'Tiger', 'Lion', 'Cow']",3,Cows are commonly kept for milk.
+Q0220,Science,Animals,Hard,Past-paper-style,Select the best answer: Which animal commonly gives us milk?,"['Lion', 'Cow', 'Tiger', 'Fox']",1,Cows are commonly kept for milk.
+Q0221,Science,Body Parts,Easy,Original,Which body part helps us hear?,"['Tongue', 'Nose', 'Eyes', 'Ears']",3,We use our ears to hear.
+Q0222,Science,Body Parts,Easy,Original,Which is true about body parts?,"['Ears', 'Tongue', 'Nose', 'Eyes']",0,We use our ears to hear.
+Q0223,Science,Body Parts,Easy,Original,Which body part helps us hear?,"['Nose', 'Eyes', 'Ears', 'Tongue']",2,We use our ears to hear.
+Q0224,Science,Body Parts,Easy,Original,Which is true about body parts?,"['Ears', 'Eyes', 'Nose', 'Tongue']",0,We use our ears to hear.
+Q0225,Science,Body Parts,Medium,Original,Which body part helps us hear?,"['Nose', 'Tongue', 'Eyes', 'Ears']",3,We use our ears to hear.
+Q0226,Science,Body Parts,Medium,Past-paper-style,Select the best answer: Which body part helps us hear?,"['Ears', 'Nose', 'Tongue', 'Eyes']",0,We use our ears to hear.
+Q0227,Science,Body Parts,Medium,Past-paper-style,Choose the correct answer about body parts.,"['Tongue', 'Eyes', 'Ears', 'Nose']",2,We use our ears to hear.
+Q0228,Science,Body Parts,Hard,Past-paper-style,Select the best answer: Which body part helps us hear?,"['Ears', 'Nose', 'Tongue', 'Eyes']",0,We use our ears to hear.
+Q0229,Science,Body Parts,Hard,Past-paper-style,Choose the correct answer about body parts.,"['Nose', 'Ears', 'Tongue', 'Eyes']",1,We use our ears to hear.
+Q0230,Science,Body Parts,Hard,Past-paper-style,Select the best answer: Which body part helps us hear?,"['Nose', 'Eyes', 'Tongue', 'Ears']",3,We use our ears to hear.
+Q0231,Science,Five Senses,Easy,Original,Which sense helps us smell a flower?,"['Smell', 'Hearing', 'Sight', 'Touch']",0,Our nose helps us smell.
+Q0232,Science,Five Senses,Easy,Original,Which is true about five senses?,"['Sight', 'Smell', 'Touch', 'Hearing']",1,Our nose helps us smell.
+Q0233,Science,Five Senses,Easy,Original,Which sense helps us smell a flower?,"['Hearing', 'Smell', 'Touch', 'Sight']",1,Our nose helps us smell.
+Q0234,Science,Five Senses,Easy,Original,Which is true about five senses?,"['Smell', 'Touch', 'Hearing', 'Sight']",0,Our nose helps us smell.
+Q0235,Science,Five Senses,Medium,Original,Which sense helps us smell a flower?,"['Hearing', 'Touch', 'Smell', 'Sight']",2,Our nose helps us smell.
+Q0236,Science,Five Senses,Medium,Past-paper-style,Select the best answer: Which sense helps us smell a flower?,"['Smell', 'Hearing', 'Touch', 'Sight']",0,Our nose helps us smell.
+Q0237,Science,Five Senses,Medium,Past-paper-style,Choose the correct answer about five senses.,"['Sight', 'Touch', 'Hearing', 'Smell']",3,Our nose helps us smell.
+Q0238,Science,Five Senses,Hard,Past-paper-style,Select the best answer: Which sense helps us smell a flower?,"['Sight', 'Smell', 'Hearing', 'Touch']",1,Our nose helps us smell.
+Q0239,Science,Five Senses,Hard,Past-paper-style,Choose the correct answer about five senses.,"['Smell', 'Sight', 'Hearing', 'Touch']",0,Our nose helps us smell.
+Q0240,Science,Five Senses,Hard,Past-paper-style,Select the best answer: Which sense helps us smell a flower?,"['Sight', 'Touch', 'Hearing', 'Smell']",3,Our nose helps us smell.
+Q0241,Science,Food and Health,Easy,Original,Which food helps build strong bones?,"['Milk', 'Chips', 'Candy', 'Soda']",0,Milk contains calcium.
+Q0242,Science,Food and Health,Easy,Original,Which is true about food and health?,"['Milk', 'Chips', 'Soda', 'Candy']",0,Milk contains calcium.
+Q0243,Science,Food and Health,Easy,Original,Which food helps build strong bones?,"['Milk', 'Candy', 'Soda', 'Chips']",0,Milk contains calcium.
+Q0244,Science,Food and Health,Easy,Original,Which is true about food and health?,"['Milk', 'Candy', 'Chips', 'Soda']",0,Milk contains calcium.
+Q0245,Science,Food and Health,Medium,Original,Which food helps build strong bones?,"['Chips', 'Soda', 'Milk', 'Candy']",2,Milk contains calcium.
+Q0246,Science,Food and Health,Medium,Past-paper-style,Select the best answer: Which food helps build strong bones?,"['Candy', 'Soda', 'Milk', 'Chips']",2,Milk contains calcium.
+Q0247,Science,Food and Health,Medium,Past-paper-style,Choose the correct answer about food and health.,"['Candy', 'Chips', 'Milk', 'Soda']",2,Milk contains calcium.
+Q0248,Science,Food and Health,Hard,Past-paper-style,Select the best answer: Which food helps build strong bones?,"['Chips', 'Candy', 'Milk', 'Soda']",2,Milk contains calcium.
+Q0249,Science,Food and Health,Hard,Past-paper-style,Choose the correct answer about food and health.,"['Milk', 'Candy', 'Chips', 'Soda']",0,Milk contains calcium.
+Q0250,Science,Food and Health,Hard,Past-paper-style,Select the best answer: Which food helps build strong bones?,"['Soda', 'Milk', 'Candy', 'Chips']",1,Milk contains calcium.
+Q0251,Science,Weather,Easy,Original,What do dark clouds sometimes bring?,"['Rain', 'Sand', 'Stones', 'Leaves']",0,Rain can fall from clouds.
+Q0252,Science,Weather,Easy,Original,Which is true about weather?,"['Sand', 'Leaves', 'Rain', 'Stones']",2,Rain can fall from clouds.
+Q0253,Science,Weather,Easy,Original,What do dark clouds sometimes bring?,"['Leaves', 'Rain', 'Sand', 'Stones']",1,Rain can fall from clouds.
+Q0254,Science,Weather,Easy,Original,Which is true about weather?,"['Rain', 'Leaves', 'Stones', 'Sand']",0,Rain can fall from clouds.
+Q0255,Science,Weather,Medium,Original,What do dark clouds sometimes bring?,"['Rain', 'Leaves', 'Stones', 'Sand']",0,Rain can fall from clouds.
+Q0256,Science,Weather,Medium,Past-paper-style,Select the best answer: What do dark clouds sometimes bring?,"['Leaves', 'Rain', 'Stones', 'Sand']",1,Rain can fall from clouds.
+Q0257,Science,Weather,Medium,Past-paper-style,Choose the correct answer about weather.,"['Stones', 'Sand', 'Rain', 'Leaves']",2,Rain can fall from clouds.
+Q0258,Science,Weather,Hard,Past-paper-style,Select the best answer: What do dark clouds sometimes bring?,"['Stones', 'Rain', 'Sand', 'Leaves']",1,Rain can fall from clouds.
+Q0259,Science,Weather,Hard,Past-paper-style,Choose the correct answer about weather.,"['Leaves', 'Sand', 'Stones', 'Rain']",3,Rain can fall from clouds.
+Q0260,Science,Weather,Hard,Past-paper-style,Select the best answer: What do dark clouds sometimes bring?,"['Leaves', 'Stones', 'Sand', 'Rain']",3,Rain can fall from clouds.
+Q0261,Science,Materials,Easy,Original,Which object is usually made of glass?,"['Woollen cap', 'Cotton shirt', 'Window pane', 'Paper bag']",2,Many windows have glass panes.
+Q0262,Science,Materials,Easy,Original,Which is true about materials?,"['Paper bag', 'Woollen cap', 'Cotton shirt', 'Window pane']",3,Many windows have glass panes.
+Q0263,Science,Materials,Easy,Original,Which object is usually made of glass?,"['Window pane', 'Paper bag', 'Cotton shirt', 'Woollen cap']",0,Many windows have glass panes.
+Q0264,Science,Materials,Easy,Original,Which is true about materials?,"['Window pane', 'Cotton shirt', 'Paper bag', 'Woollen cap']",0,Many windows have glass panes.
+Q0265,Science,Materials,Medium,Original,Which object is usually made of glass?,"['Woollen cap', 'Cotton shirt', 'Window pane', 'Paper bag']",2,Many windows have glass panes.
+Q0266,Science,Materials,Medium,Past-paper-style,Select the best answer: Which object is usually made of glass?,"['Paper bag', 'Cotton shirt', 'Woollen cap', 'Window pane']",3,Many windows have glass panes.
+Q0267,Science,Materials,Medium,Past-paper-style,Choose the correct answer about materials.,"['Woollen cap', 'Cotton shirt', 'Window pane', 'Paper bag']",2,Many windows have glass panes.
+Q0268,Science,Materials,Hard,Past-paper-style,Select the best answer: Which object is usually made of glass?,"['Window pane', 'Cotton shirt', 'Paper bag', 'Woollen cap']",0,Many windows have glass panes.
+Q0269,Science,Materials,Hard,Past-paper-style,Choose the correct answer about materials.,"['Paper bag', 'Cotton shirt', 'Window pane', 'Woollen cap']",2,Many windows have glass panes.
+Q0270,Science,Materials,Hard,Past-paper-style,Select the best answer: Which object is usually made of glass?,"['Woollen cap', 'Paper bag', 'Cotton shirt', 'Window pane']",3,Many windows have glass panes.
+Q0271,Science,Environment,Easy,Original,Where should waste paper go?,"['Recycling bin', 'Pond', 'River', 'Road']",0,Paper can often be recycled.
+Q0272,Science,Environment,Easy,Original,Which is true about environment?,"['Recycling bin', 'Road', 'Pond', 'River']",0,Paper can often be recycled.
+Q0273,Science,Environment,Easy,Original,Where should waste paper go?,"['Pond', 'River', 'Recycling bin', 'Road']",2,Paper can often be recycled.
+Q0274,Science,Environment,Easy,Original,Which is true about environment?,"['Road', 'Recycling bin', 'River', 'Pond']",1,Paper can often be recycled.
+Q0275,Science,Environment,Medium,Original,Where should waste paper go?,"['Recycling bin', 'River', 'Pond', 'Road']",0,Paper can often be recycled.
+Q0276,Science,Environment,Medium,Past-paper-style,Select the best answer: Where should waste paper go?,"['Pond', 'Recycling bin', 'River', 'Road']",1,Paper can often be recycled.
+Q0277,Science,Environment,Medium,Past-paper-style,Choose the correct answer about environment.,"['Recycling bin', 'Pond', 'River', 'Road']",0,Paper can often be recycled.
+Q0278,Science,Environment,Hard,Past-paper-style,Select the best answer: Where should waste paper go?,"['Pond', 'Recycling bin', 'River', 'Road']",1,Paper can often be recycled.
+Q0279,Science,Environment,Hard,Past-paper-style,Choose the correct answer about environment.,"['River', 'Recycling bin', 'Pond', 'Road']",1,Paper can often be recycled.
+Q0280,Science,Environment,Hard,Past-paper-style,Select the best answer: Where should waste paper go?,"['River', 'Recycling bin', 'Pond', 'Road']",1,Paper can often be recycled.
+Q0281,Science,Safety,Easy,Original,What should you do before crossing a road?,"['Close your eyes', 'Run without looking', 'Play on the road', 'Look both ways and use a safe crossing']",3,Look carefully and cross with an adult or at a safe crossing.
+Q0282,Science,Safety,Easy,Original,Which is true about safety?,"['Look both ways and use a safe crossing', 'Play on the road', 'Close your eyes', 'Run without looking']",0,Look carefully and cross with an adult or at a safe crossing.
+Q0283,Science,Safety,Easy,Original,What should you do before crossing a road?,"['Look both ways and use a safe crossing', 'Play on the road', 'Close your eyes', 'Run without looking']",0,Look carefully and cross with an adult or at a safe crossing.
+Q0284,Science,Safety,Easy,Original,Which is true about safety?,"['Run without looking', 'Play on the road', 'Close your eyes', 'Look both ways and use a safe crossing']",3,Look carefully and cross with an adult or at a safe crossing.
+Q0285,Science,Safety,Medium,Original,What should you do before crossing a road?,"['Run without looking', 'Play on the road', 'Look both ways and use a safe crossing', 'Close your eyes']",2,Look carefully and cross with an adult or at a safe crossing.
+Q0286,Science,Safety,Medium,Past-paper-style,Select the best answer: What should you do before crossing a road?,"['Play on the road', 'Close your eyes', 'Run without looking', 'Look both ways and use a safe crossing']",3,Look carefully and cross with an adult or at a safe crossing.
+Q0287,Science,Safety,Medium,Past-paper-style,Choose the correct answer about safety.,"['Run without looking', 'Close your eyes', 'Look both ways and use a safe crossing', 'Play on the road']",2,Look carefully and cross with an adult or at a safe crossing.
+Q0288,Science,Safety,Hard,Past-paper-style,Select the best answer: What should you do before crossing a road?,"['Look both ways and use a safe crossing', 'Play on the road', 'Close your eyes', 'Run without looking']",0,Look carefully and cross with an adult or at a safe crossing.
+Q0289,Science,Safety,Hard,Past-paper-style,Choose the correct answer about safety.,"['Run without looking', 'Look both ways and use a safe crossing', 'Play on the road', 'Close your eyes']",1,Look carefully and cross with an adult or at a safe crossing.
+Q0290,Science,Safety,Hard,Past-paper-style,Select the best answer: What should you do before crossing a road?,"['Close your eyes', 'Look both ways and use a safe crossing', 'Play on the road', 'Run without looking']",1,Look carefully and cross with an adult or at a safe crossing.
+Q0291,Science,Living Things,Easy,Original,Which one is a living thing?,"['Stone', 'Chair', 'Pencil', 'Butterfly']",3,A butterfly grows and needs food.
+Q0292,Science,Living Things,Easy,Original,Which is true about living things?,"['Butterfly', 'Stone', 'Pencil', 'Chair']",0,A butterfly grows and needs food.
+Q0293,Science,Living Things,Easy,Original,Which one is a living thing?,"['Chair', 'Stone', 'Pencil', 'Butterfly']",3,A butterfly grows and needs food.
+Q0294,Science,Living Things,Easy,Original,Which is true about living things?,"['Chair', 'Butterfly', 'Stone', 'Pencil']",1,A butterfly grows and needs food.
+Q0295,Science,Living Things,Medium,Original,Which one is a living thing?,"['Butterfly', 'Chair', 'Stone', 'Pencil']",0,A butterfly grows and needs food.
+Q0296,Science,Living Things,Medium,Past-paper-style,Select the best answer: Which one is a living thing?,"['Stone', 'Pencil', 'Chair', 'Butterfly']",3,A butterfly grows and needs food.
+Q0297,Science,Living Things,Medium,Past-paper-style,Choose the correct answer about living things.,"['Stone', 'Butterfly', 'Pencil', 'Chair']",1,A butterfly grows and needs food.
+Q0298,Science,Living Things,Hard,Past-paper-style,Select the best answer: Which one is a living thing?,"['Chair', 'Pencil', 'Stone', 'Butterfly']",3,A butterfly grows and needs food.
+Q0299,Science,Living Things,Hard,Past-paper-style,Choose the correct answer about living things.,"['Stone', 'Pencil', 'Chair', 'Butterfly']",3,A butterfly grows and needs food.
+Q0300,Science,Living Things,Hard,Past-paper-style,Select the best answer: Which one is a living thing?,"['Stone', 'Chair', 'Pencil', 'Butterfly']",3,A butterfly grows and needs food.
+Q0301,General Knowledge,India,Easy,Original,What is the name of our country?,"['Brazil', 'Japan', 'Italy', 'India']",3,India is the country named in the question.
+Q0302,General Knowledge,India,Easy,Original,Which of these is related to india?,"['Brazil', 'Italy', 'Japan', 'India']",3,India is the country named in the question.
+Q0303,General Knowledge,India,Easy,Original,What is the name of our country?,"['India', 'Italy', 'Japan', 'Brazil']",0,India is the country named in the question.
+Q0304,General Knowledge,India,Easy,Original,Which of these is related to india?,"['India', 'Italy', 'Brazil', 'Japan']",0,India is the country named in the question.
+Q0305,General Knowledge,India,Medium,Original,What is the name of our country?,"['Japan', 'India', 'Brazil', 'Italy']",1,India is the country named in the question.
+Q0306,General Knowledge,India,Medium,Past-paper-style,Which answer is true? (India),"['Japan', 'India', 'Brazil', 'Italy']",1,India is the country named in the question.
+Q0307,General Knowledge,India,Medium,Past-paper-style,Choose the correct answer about india.,"['Brazil', 'Italy', 'Japan', 'India']",3,India is the country named in the question.
+Q0308,General Knowledge,India,Hard,Past-paper-style,Which answer is true? (India),"['Brazil', 'Italy', 'Japan', 'India']",3,India is the country named in the question.
+Q0309,General Knowledge,India,Hard,Past-paper-style,Choose the correct answer about india.,"['India', 'Japan', 'Brazil', 'Italy']",0,India is the country named in the question.
+Q0310,General Knowledge,India,Hard,Past-paper-style,Which answer is true? (India),"['India', 'Italy', 'Japan', 'Brazil']",0,India is the country named in the question.
+Q0311,General Knowledge,Days and Months,Easy,Original,How many days are there in a week?,"['Five', 'Six', 'Seven', 'Eight']",2,There are seven days in a week.
+Q0312,General Knowledge,Days and Months,Easy,Original,Which of these is related to days and months?,"['Six', 'Eight', 'Seven', 'Five']",2,There are seven days in a week.
+Q0313,General Knowledge,Days and Months,Easy,Original,How many days are there in a week?,"['Seven', 'Five', 'Six', 'Eight']",0,There are seven days in a week.
+Q0314,General Knowledge,Days and Months,Easy,Original,Which of these is related to days and months?,"['Six', 'Eight', 'Five', 'Seven']",3,There are seven days in a week.
+Q0315,General Knowledge,Days and Months,Medium,Original,How many days are there in a week?,"['Six', 'Seven', 'Five', 'Eight']",1,There are seven days in a week.
+Q0316,General Knowledge,Days and Months,Medium,Past-paper-style,Which answer is true? (Days and Months),"['Eight', 'Six', 'Five', 'Seven']",3,There are seven days in a week.
+Q0317,General Knowledge,Days and Months,Medium,Past-paper-style,Choose the correct answer about days and months.,"['Six', 'Eight', 'Seven', 'Five']",2,There are seven days in a week.
+Q0318,General Knowledge,Days and Months,Hard,Past-paper-style,Which answer is true? (Days and Months),"['Six', 'Eight', 'Seven', 'Five']",2,There are seven days in a week.
+Q0319,General Knowledge,Days and Months,Hard,Past-paper-style,Choose the correct answer about days and months.,"['Seven', 'Eight', 'Six', 'Five']",0,There are seven days in a week.
+Q0320,General Knowledge,Days and Months,Hard,Past-paper-style,Which answer is true? (Days and Months),"['Eight', 'Seven', 'Six', 'Five']",1,There are seven days in a week.
+Q0321,General Knowledge,Transport,Easy,Original,Which vehicle travels on railway tracks?,"['Train', 'Bus', 'Boat', 'Bicycle']",0,A train travels on railway tracks.
+Q0322,General Knowledge,Transport,Easy,Original,Which of these is related to transport?,"['Train', 'Bus', 'Boat', 'Bicycle']",0,A train travels on railway tracks.
+Q0323,General Knowledge,Transport,Easy,Original,Which vehicle travels on railway tracks?,"['Boat', 'Train', 'Bus', 'Bicycle']",1,A train travels on railway tracks.
+Q0324,General Knowledge,Transport,Easy,Original,Which of these is related to transport?,"['Boat', 'Bus', 'Bicycle', 'Train']",3,A train travels on railway tracks.
+Q0325,General Knowledge,Transport,Medium,Original,Which vehicle travels on railway tracks?,"['Boat', 'Bus', 'Bicycle', 'Train']",3,A train travels on railway tracks.
+Q0326,General Knowledge,Transport,Medium,Past-paper-style,Which answer is true? (Transport),"['Bus', 'Boat', 'Bicycle', 'Train']",3,A train travels on railway tracks.
+Q0327,General Knowledge,Transport,Medium,Past-paper-style,Choose the correct answer about transport.,"['Boat', 'Train', 'Bus', 'Bicycle']",1,A train travels on railway tracks.
+Q0328,General Knowledge,Transport,Hard,Past-paper-style,Which answer is true? (Transport),"['Train', 'Bus', 'Bicycle', 'Boat']",0,A train travels on railway tracks.
+Q0329,General Knowledge,Transport,Hard,Past-paper-style,Choose the correct answer about transport.,"['Train', 'Boat', 'Bicycle', 'Bus']",0,A train travels on railway tracks.
+Q0330,General Knowledge,Transport,Hard,Past-paper-style,Which answer is true? (Transport),"['Boat', 'Bus', 'Train', 'Bicycle']",2,A train travels on railway tracks.
+Q0331,General Knowledge,Community Helpers,Easy,Original,Who helps us when we are sick?,"['Doctor', 'Pilot', 'Farmer', 'Tailor']",0,A doctor helps care for sick people.
+Q0332,General Knowledge,Community Helpers,Easy,Original,Which of these is related to community helpers?,"['Tailor', 'Farmer', 'Doctor', 'Pilot']",2,A doctor helps care for sick people.
+Q0333,General Knowledge,Community Helpers,Easy,Original,Who helps us when we are sick?,"['Pilot', 'Doctor', 'Farmer', 'Tailor']",1,A doctor helps care for sick people.
+Q0334,General Knowledge,Community Helpers,Easy,Original,Which of these is related to community helpers?,"['Doctor', 'Pilot', 'Farmer', 'Tailor']",0,A doctor helps care for sick people.
+Q0335,General Knowledge,Community Helpers,Medium,Original,Who helps us when we are sick?,"['Tailor', 'Doctor', 'Pilot', 'Farmer']",1,A doctor helps care for sick people.
+Q0336,General Knowledge,Community Helpers,Medium,Past-paper-style,Which answer is true? (Community Helpers),"['Doctor', 'Pilot', 'Farmer', 'Tailor']",0,A doctor helps care for sick people.
+Q0337,General Knowledge,Community Helpers,Medium,Past-paper-style,Choose the correct answer about community helpers.,"['Pilot', 'Farmer', 'Doctor', 'Tailor']",2,A doctor helps care for sick people.
+Q0338,General Knowledge,Community Helpers,Hard,Past-paper-style,Which answer is true? (Community Helpers),"['Farmer', 'Doctor', 'Tailor', 'Pilot']",1,A doctor helps care for sick people.
+Q0339,General Knowledge,Community Helpers,Hard,Past-paper-style,Choose the correct answer about community helpers.,"['Doctor', 'Pilot', 'Farmer', 'Tailor']",0,A doctor helps care for sick people.
+Q0340,General Knowledge,Community Helpers,Hard,Past-paper-style,Which answer is true? (Community Helpers),"['Pilot', 'Farmer', 'Tailor', 'Doctor']",3,A doctor helps care for sick people.
+Q0341,General Knowledge,Sports,Easy,Original,How many players from one football team are on the field?,"['Eleven', 'Five', 'Seven', 'Nine']",0,A standard football team has eleven players on the field.
+Q0342,General Knowledge,Sports,Easy,Original,Which of these is related to sports?,"['Eleven', 'Nine', 'Five', 'Seven']",0,A standard football team has eleven players on the field.
+Q0343,General Knowledge,Sports,Easy,Original,How many players from one football team are on the field?,"['Seven', 'Five', 'Nine', 'Eleven']",3,A standard football team has eleven players on the field.
+Q0344,General Knowledge,Sports,Easy,Original,Which of these is related to sports?,"['Seven', 'Five', 'Eleven', 'Nine']",2,A standard football team has eleven players on the field.
+Q0345,General Knowledge,Sports,Medium,Original,How many players from one football team are on the field?,"['Nine', 'Seven', 'Five', 'Eleven']",3,A standard football team has eleven players on the field.
+Q0346,General Knowledge,Sports,Medium,Past-paper-style,Which answer is true? (Sports),"['Five', 'Nine', 'Eleven', 'Seven']",2,A standard football team has eleven players on the field.
+Q0347,General Knowledge,Sports,Medium,Past-paper-style,Choose the correct answer about sports.,"['Five', 'Eleven', 'Nine', 'Seven']",1,A standard football team has eleven players on the field.
+Q0348,General Knowledge,Sports,Hard,Past-paper-style,Which answer is true? (Sports),"['Five', 'Eleven', 'Nine', 'Seven']",1,A standard football team has eleven players on the field.
+Q0349,General Knowledge,Sports,Hard,Past-paper-style,Choose the correct answer about sports.,"['Eleven', 'Five', 'Seven', 'Nine']",0,A standard football team has eleven players on the field.
+Q0350,General Knowledge,Sports,Hard,Past-paper-style,Which answer is true? (Sports),"['Seven', 'Nine', 'Eleven', 'Five']",2,A standard football team has eleven players on the field.
+Q0351,General Knowledge,Places,Easy,Original,Where can we borrow books?,"['Bakery', 'Farm', 'Library', 'Garage']",2,A library lends books.
+Q0352,General Knowledge,Places,Easy,Original,Which of these is related to places?,"['Library', 'Garage', 'Bakery', 'Farm']",0,A library lends books.
+Q0353,General Knowledge,Places,Easy,Original,Where can we borrow books?,"['Library', 'Bakery', 'Farm', 'Garage']",0,A library lends books.
+Q0354,General Knowledge,Places,Easy,Original,Which of these is related to places?,"['Garage', 'Library', 'Bakery', 'Farm']",1,A library lends books.
+Q0355,General Knowledge,Places,Medium,Original,Where can we borrow books?,"['Farm', 'Bakery', 'Garage', 'Library']",3,A library lends books.
+Q0356,General Knowledge,Places,Medium,Past-paper-style,Which answer is true? (Places),"['Library', 'Garage', 'Farm', 'Bakery']",0,A library lends books.
+Q0357,General Knowledge,Places,Medium,Past-paper-style,Choose the correct answer about places.,"['Farm', 'Garage', 'Library', 'Bakery']",2,A library lends books.
+Q0358,General Knowledge,Places,Hard,Past-paper-style,Which answer is true? (Places),"['Bakery', 'Farm', 'Garage', 'Library']",3,A library lends books.
+Q0359,General Knowledge,Places,Hard,Past-paper-style,Choose the correct answer about places.,"['Garage', 'Farm', 'Library', 'Bakery']",2,A library lends books.
+Q0360,General Knowledge,Places,Hard,Past-paper-style,Which answer is true? (Places),"['Garage', 'Bakery', 'Library', 'Farm']",2,A library lends books.
+Q0361,General Knowledge,National Events,Easy,Original,When is Independence Day celebrated in India?,"['2 October', '14 November', '26 January', '15 August']",3,India celebrates Independence Day on 15 August.
+Q0362,General Knowledge,National Events,Easy,Original,Which of these is related to national events?,"['15 August', '26 January', '2 October', '14 November']",0,India celebrates Independence Day on 15 August.
+Q0363,General Knowledge,National Events,Easy,Original,When is Independence Day celebrated in India?,"['26 January', '14 November', '2 October', '15 August']",3,India celebrates Independence Day on 15 August.
+Q0364,General Knowledge,National Events,Easy,Original,Which of these is related to national events?,"['26 January', '15 August', '14 November', '2 October']",1,India celebrates Independence Day on 15 August.
+Q0365,General Knowledge,National Events,Medium,Original,When is Independence Day celebrated in India?,"['14 November', '2 October', '26 January', '15 August']",3,India celebrates Independence Day on 15 August.
+Q0366,General Knowledge,National Events,Medium,Past-paper-style,Which answer is true? (National Events),"['2 October', '15 August', '26 January', '14 November']",1,India celebrates Independence Day on 15 August.
+Q0367,General Knowledge,National Events,Medium,Past-paper-style,Choose the correct answer about national events.,"['2 October', '26 January', '14 November', '15 August']",3,India celebrates Independence Day on 15 August.
+Q0368,General Knowledge,National Events,Hard,Past-paper-style,Which answer is true? (National Events),"['2 October', '26 January', '14 November', '15 August']",3,India celebrates Independence Day on 15 August.
+Q0369,General Knowledge,National Events,Hard,Past-paper-style,Choose the correct answer about national events.,"['26 January', '2 October', '15 August', '14 November']",2,India celebrates Independence Day on 15 August.
+Q0370,General Knowledge,National Events,Hard,Past-paper-style,Which answer is true? (National Events),"['26 January', '14 November', '15 August', '2 October']",2,India celebrates Independence Day on 15 August.
+Q0371,General Knowledge,Earth and Space,Easy,Original,Which planet do we live on?,"['Jupiter', 'Mars', 'Venus', 'Earth']",3,We live on planet Earth.
+Q0372,General Knowledge,Earth and Space,Easy,Original,Which of these is related to earth and space?,"['Mars', 'Venus', 'Jupiter', 'Earth']",3,We live on planet Earth.
+Q0373,General Knowledge,Earth and Space,Easy,Original,Which planet do we live on?,"['Jupiter', 'Earth', 'Venus', 'Mars']",1,We live on planet Earth.
+Q0374,General Knowledge,Earth and Space,Easy,Original,Which of these is related to earth and space?,"['Jupiter', 'Venus', 'Earth', 'Mars']",2,We live on planet Earth.
+Q0375,General Knowledge,Earth and Space,Medium,Original,Which planet do we live on?,"['Jupiter', 'Mars', 'Earth', 'Venus']",2,We live on planet Earth.
+Q0376,General Knowledge,Earth and Space,Medium,Past-paper-style,Which answer is true? (Earth and Space),"['Mars', 'Jupiter', 'Venus', 'Earth']",3,We live on planet Earth.
+Q0377,General Knowledge,Earth and Space,Medium,Past-paper-style,Choose the correct answer about earth and space.,"['Jupiter', 'Venus', 'Mars', 'Earth']",3,We live on planet Earth.
+Q0378,General Knowledge,Earth and Space,Hard,Past-paper-style,Which answer is true? (Earth and Space),"['Venus', 'Mars', 'Earth', 'Jupiter']",2,We live on planet Earth.
+Q0379,General Knowledge,Earth and Space,Hard,Past-paper-style,Choose the correct answer about earth and space.,"['Venus', 'Jupiter', 'Earth', 'Mars']",2,We live on planet Earth.
+Q0380,General Knowledge,Earth and Space,Hard,Past-paper-style,Which answer is true? (Earth and Space),"['Venus', 'Earth', 'Mars', 'Jupiter']",1,We live on planet Earth.
+Q0381,General Knowledge,Arts and Culture,Easy,Original,Which instrument has black and white keys?,"['Flute', 'Drum', 'Piano', 'Tambourine']",2,A piano has black and white keys.
+Q0382,General Knowledge,Arts and Culture,Easy,Original,Which of these is related to arts and culture?,"['Flute', 'Piano', 'Drum', 'Tambourine']",1,A piano has black and white keys.
+Q0383,General Knowledge,Arts and Culture,Easy,Original,Which instrument has black and white keys?,"['Drum', 'Piano', 'Flute', 'Tambourine']",1,A piano has black and white keys.
+Q0384,General Knowledge,Arts and Culture,Easy,Original,Which of these is related to arts and culture?,"['Flute', 'Drum', 'Piano', 'Tambourine']",2,A piano has black and white keys.
+Q0385,General Knowledge,Arts and Culture,Medium,Original,Which instrument has black and white keys?,"['Tambourine', 'Piano', 'Flute', 'Drum']",1,A piano has black and white keys.
+Q0386,General Knowledge,Arts and Culture,Medium,Past-paper-style,Which answer is true? (Arts and Culture),"['Piano', 'Tambourine', 'Drum', 'Flute']",0,A piano has black and white keys.
+Q0387,General Knowledge,Arts and Culture,Medium,Past-paper-style,Choose the correct answer about arts and culture.,"['Piano', 'Drum', 'Tambourine', 'Flute']",0,A piano has black and white keys.
+Q0388,General Knowledge,Arts and Culture,Hard,Past-paper-style,Which answer is true? (Arts and Culture),"['Tambourine', 'Drum', 'Piano', 'Flute']",2,A piano has black and white keys.
+Q0389,General Knowledge,Arts and Culture,Hard,Past-paper-style,Choose the correct answer about arts and culture.,"['Tambourine', 'Piano', 'Flute', 'Drum']",1,A piano has black and white keys.
+Q0390,General Knowledge,Arts and Culture,Hard,Past-paper-style,Which answer is true? (Arts and Culture),"['Drum', 'Tambourine', 'Piano', 'Flute']",2,A piano has black and white keys.
+Q0391,General Knowledge,Everyday Knowledge,Easy,Original,Which tool tells us the time?,"['Pillow', 'Plate', 'Clock', 'Comb']",2,A clock tells us the time.
+Q0392,General Knowledge,Everyday Knowledge,Easy,Original,Which of these is related to everyday knowledge?,"['Clock', 'Pillow', 'Plate', 'Comb']",0,A clock tells us the time.
+Q0393,General Knowledge,Everyday Knowledge,Easy,Original,Which tool tells us the time?,"['Comb', 'Pillow', 'Clock', 'Plate']",2,A clock tells us the time.
+Q0394,General Knowledge,Everyday Knowledge,Easy,Original,Which of these is related to everyday knowledge?,"['Plate', 'Comb', 'Pillow', 'Clock']",3,A clock tells us the time.
+Q0395,General Knowledge,Everyday Knowledge,Medium,Original,Which tool tells us the time?,"['Pillow', 'Comb', 'Clock', 'Plate']",2,A clock tells us the time.
+Q0396,General Knowledge,Everyday Knowledge,Medium,Past-paper-style,Which answer is true? (Everyday Knowledge),"['Plate', 'Comb', 'Clock', 'Pillow']",2,A clock tells us the time.
+Q0397,General Knowledge,Everyday Knowledge,Medium,Past-paper-style,Choose the correct answer about everyday knowledge.,"['Clock', 'Plate', 'Pillow', 'Comb']",0,A clock tells us the time.
+Q0398,General Knowledge,Everyday Knowledge,Hard,Past-paper-style,Which answer is true? (Everyday Knowledge),"['Pillow', 'Comb', 'Clock', 'Plate']",2,A clock tells us the time.
+Q0399,General Knowledge,Everyday Knowledge,Hard,Past-paper-style,Choose the correct answer about everyday knowledge.,"['Clock', 'Pillow', 'Plate', 'Comb']",0,A clock tells us the time.
+Q0400,General Knowledge,Everyday Knowledge,Hard,Past-paper-style,Which answer is true? (Everyday Knowledge),"['Comb', 'Clock', 'Plate', 'Pillow']",1,A clock tells us the time.
+Q0401,Logical Reasoning,Number Patterns,Easy,Original,"Find the next number: 1, 2, 3, 4, __.","['4', '5', '7', '6']",1,Each number increases by 1.
+Q0402,Logical Reasoning,Number Patterns,Easy,Original,"Find the next number: 3, 6, 9, 12, __.","['15', '17', '16', '12']",0,Each number increases by 3.
+Q0403,Logical Reasoning,Number Patterns,Easy,Original,"Find the next number: 5, 6, 7, 8, __.","['9', '11', '10', '8']",0,Each number increases by 1.
+Q0404,Logical Reasoning,Number Patterns,Easy,Original,"Find the next number: 7, 10, 13, 16, __.","['21', '16', '20', '19']",3,Each number increases by 3.
+Q0405,Logical Reasoning,Number Patterns,Medium,Original,"Find the next number: 1, 2, 3, 4, __.","['5', '6', '4', '7']",0,Each number increases by 1.
+Q0406,Logical Reasoning,Number Patterns,Medium,Original,"Find the next number: 4, 8, 12, 16, __.","['22', '21', '20', '16']",2,Each number increases by 4.
+Q0407,Logical Reasoning,Number Patterns,Medium,Original,"Find the next number: 6, 8, 10, 12, __.","['14', '15', '16', '12']",0,Each number increases by 2.
+Q0408,Logical Reasoning,Number Patterns,Hard,Original,"Find the next number: 8, 12, 16, 20, __.","['25', '20', '24', '26']",2,Each number increases by 4.
+Q0409,Logical Reasoning,Number Patterns,Hard,Original,"Find the next number: 2, 4, 6, 8, __.","['10', '11', '8', '12']",0,Each number increases by 2.
+Q0410,Logical Reasoning,Number Patterns,Hard,Original,"Find the next number: 4, 8, 12, 16, __.","['21', '22', '16', '20']",3,Each number increases by 4.
+Q0411,Logical Reasoning,Odd One Out,Easy,Past-paper-style,"Which one is different: rose, lotus, lily, mango?","['lotus', 'rose', 'lily', 'mango']",3,Mango is a fruit; the others are flowers.
+Q0412,Logical Reasoning,Odd One Out,Easy,Past-paper-style,"Which one is different: bus, train, apple, bicycle?","['bicycle', 'train', 'apple', 'bus']",0,Apple is food; the others are vehicles.
+Q0413,Logical Reasoning,Odd One Out,Easy,Past-paper-style,"Which one is different: red, blue, green, table?","['green', 'blue', 'table', 'red']",2,Table is not a colour.
+Q0414,Logical Reasoning,Odd One Out,Easy,Past-paper-style,"Which one is different: cat, dog, cow, car?","['car', 'cow', 'dog', 'cat']",0,Car is not an animal.
+Q0415,Logical Reasoning,Odd One Out,Medium,Past-paper-style,"Which one is different: circle, square, triangle, banana?","['triangle', 'circle', 'banana', 'square']",2,Banana is a fruit; the others are shapes.
+Q0416,Logical Reasoning,Odd One Out,Medium,Past-paper-style,"Which one is different: cat, dog, cow, car?","['dog', 'cow', 'car', 'cat']",2,Car is not an animal.
+Q0417,Logical Reasoning,Odd One Out,Medium,Past-paper-style,"Which one is different: circle, square, triangle, banana?","['square', 'circle', 'triangle', 'banana']",3,Banana is a fruit; the others are shapes.
+Q0418,Logical Reasoning,Odd One Out,Hard,Past-paper-style,"Which one is different: rose, lotus, lily, mango?","['lily', 'rose', 'mango', 'lotus']",2,Mango is a fruit; the others are flowers.
+Q0419,Logical Reasoning,Odd One Out,Hard,Past-paper-style,"Which one is different: bus, train, apple, bicycle?","['apple', 'train', 'bicycle', 'bus']",2,Apple is food; the others are vehicles.
+Q0420,Logical Reasoning,Odd One Out,Hard,Past-paper-style,"Which one is different: red, blue, green, table?","['green', 'red', 'table', 'blue']",2,Table is not a colour.
+Q0421,Logical Reasoning,Ordering,Easy,Original,Which number is smaller: 1 or 3?,"['1', '4', '3', '0']",0,1 is smaller than 3.
+Q0422,Logical Reasoning,Ordering,Easy,Original,Which number is smaller: 3 or 5?,"['6', '5', '3', '2']",2,3 is smaller than 5.
+Q0423,Logical Reasoning,Ordering,Easy,Original,Which number is smaller: 5 or 7?,"['5', '8', '7', '4']",0,5 is smaller than 7.
+Q0424,Logical Reasoning,Ordering,Easy,Original,Which number is smaller: 7 or 9?,"['10', '7', '6', '9']",1,7 is smaller than 9.
+Q0425,Logical Reasoning,Ordering,Medium,Original,Which number is smaller: 9 or 11?,"['11', '8', '12', '9']",3,9 is smaller than 11.
+Q0426,Logical Reasoning,Ordering,Medium,Original,Which number is smaller: 2 or 4?,"['2', '5', '4', '1']",0,2 is smaller than 4.
+Q0427,Logical Reasoning,Ordering,Medium,Original,Which number is smaller: 4 or 6?,"['7', '3', '6', '4']",3,4 is smaller than 6.
+Q0428,Logical Reasoning,Ordering,Hard,Original,Which number is smaller: 6 or 8?,"['5', '8', '9', '6']",3,6 is smaller than 8.
+Q0429,Logical Reasoning,Ordering,Hard,Original,Which number is smaller: 8 or 10?,"['11', '7', '8', '10']",2,8 is smaller than 10.
+Q0430,Logical Reasoning,Ordering,Hard,Original,Which number is smaller: 10 or 12?,"['12', '9', '13', '10']",3,10 is smaller than 12.
+Q0431,Logical Reasoning,Analogies,Easy,Past-paper-style,A puppy is a young dog. Which animal is the adult?,"['cat', 'hen', 'cow', 'dog']",3,A puppy grows into a dog.
+Q0432,Logical Reasoning,Analogies,Easy,Past-paper-style,A calf is a young cow. Which animal is the adult?,"['hen', 'dog', 'cat', 'cow']",3,A calf grows into a cow.
+Q0433,Logical Reasoning,Analogies,Easy,Past-paper-style,A foal is a young horse. Which animal is the adult?,"['cow', 'horse', 'dog', 'cat']",1,A foal grows into a horse.
+Q0434,Logical Reasoning,Analogies,Easy,Past-paper-style,A kitten is a young cat. Which animal is the adult?,"['cow', 'cat', 'dog', 'hen']",1,A kitten grows into a cat.
+Q0435,Logical Reasoning,Analogies,Medium,Past-paper-style,A chick is a young hen. Which animal is the adult?,"['cat', 'cow', 'dog', 'hen']",3,A chick grows into a hen.
+Q0436,Logical Reasoning,Analogies,Medium,Past-paper-style,A kitten is a young cat. Which animal is the adult?,"['cat', 'dog', 'cow', 'hen']",0,A kitten grows into a cat.
+Q0437,Logical Reasoning,Analogies,Medium,Past-paper-style,A chick is a young hen. Which animal is the adult?,"['cow', 'cat', 'hen', 'dog']",2,A chick grows into a hen.
+Q0438,Logical Reasoning,Analogies,Hard,Past-paper-style,A puppy is a young dog. Which animal is the adult?,"['hen', 'cat', 'dog', 'cow']",2,A puppy grows into a dog.
+Q0439,Logical Reasoning,Analogies,Hard,Past-paper-style,A calf is a young cow. Which animal is the adult?,"['cow', 'hen', 'dog', 'cat']",0,A calf grows into a cow.
+Q0440,Logical Reasoning,Analogies,Hard,Past-paper-style,A foal is a young horse. Which animal is the adult?,"['horse', 'cow', 'cat', 'dog']",0,A foal grows into a horse.
+Q0441,Logical Reasoning,Directions,Easy,Original,Which direction is opposite to north?,"['east', 'west', 'south', 'north']",2,The opposite of north is south.
+Q0442,Logical Reasoning,Directions,Easy,Original,Which direction is opposite to east?,"['east', 'west', 'south', 'north']",1,The opposite of east is west.
+Q0443,Logical Reasoning,Directions,Easy,Original,Which direction is opposite to north?,"['west', 'south', 'north', 'east']",1,The opposite of north is south.
+Q0444,Logical Reasoning,Directions,Easy,Original,Which direction is opposite to east?,"['west', 'north', 'south', 'east']",0,The opposite of east is west.
+Q0445,Logical Reasoning,Directions,Medium,Original,Which direction is opposite to north?,"['west', 'south', 'east', 'north']",1,The opposite of north is south.
+Q0446,Logical Reasoning,Directions,Medium,Original,Which direction is opposite to west?,"['north', 'south', 'east', 'west']",2,The opposite of west is east.
+Q0447,Logical Reasoning,Directions,Medium,Original,Which direction is opposite to south?,"['west', 'south', 'north', 'east']",2,The opposite of south is north.
+Q0448,Logical Reasoning,Directions,Hard,Original,Which direction is opposite to west?,"['south', 'west', 'east', 'north']",2,The opposite of west is east.
+Q0449,Logical Reasoning,Directions,Hard,Original,Which direction is opposite to south?,"['east', 'west', 'north', 'south']",2,The opposite of south is north.
+Q0450,Logical Reasoning,Directions,Hard,Original,Which direction is opposite to west?,"['north', 'east', 'south', 'west']",1,The opposite of west is east.
+Q0451,Logical Reasoning,Grouping,Easy,Past-paper-style,Is a apple a fruit or a vegetable?,"['fruit', 'vehicle', 'furniture', 'school subject']",0,A apple is a fruit.
+Q0452,Logical Reasoning,Grouping,Easy,Past-paper-style,Is a carrot a fruit or a vegetable?,"['furniture', 'school subject', 'vehicle', 'vegetable']",3,A carrot is a vegetable.
+Q0453,Logical Reasoning,Grouping,Easy,Past-paper-style,Is a grape a fruit or a vegetable?,"['vehicle', 'fruit', 'furniture', 'school subject']",1,A grape is a fruit.
+Q0454,Logical Reasoning,Grouping,Easy,Past-paper-style,Is a banana a fruit or a vegetable?,"['fruit', 'vehicle', 'furniture', 'school subject']",0,A banana is a fruit.
+Q0455,Logical Reasoning,Grouping,Medium,Past-paper-style,Is a mango a fruit or a vegetable?,"['school subject', 'fruit', 'furniture', 'vehicle']",1,A mango is a fruit.
+Q0456,Logical Reasoning,Grouping,Medium,Past-paper-style,Is a banana a fruit or a vegetable?,"['furniture', 'vehicle', 'school subject', 'fruit']",3,A banana is a fruit.
+Q0457,Logical Reasoning,Grouping,Medium,Past-paper-style,Is a mango a fruit or a vegetable?,"['furniture', 'vehicle', 'fruit', 'school subject']",2,A mango is a fruit.
+Q0458,Logical Reasoning,Grouping,Hard,Past-paper-style,Is a apple a fruit or a vegetable?,"['vehicle', 'fruit', 'school subject', 'furniture']",1,A apple is a fruit.
+Q0459,Logical Reasoning,Grouping,Hard,Past-paper-style,Is a carrot a fruit or a vegetable?,"['furniture', 'vehicle', 'school subject', 'vegetable']",3,A carrot is a vegetable.
+Q0460,Logical Reasoning,Grouping,Hard,Past-paper-style,Is a grape a fruit or a vegetable?,"['fruit', 'vehicle', 'school subject', 'furniture']",0,A grape is a fruit.
+Q0461,Logical Reasoning,Shape Reasoning,Easy,Original,Which shape has 3 sides?,"['circle', 'pentagon', 'square', 'triangle']",3,A triangle has 3 sides.
+Q0462,Logical Reasoning,Shape Reasoning,Easy,Original,Which shape has 5 sides?,"['circle', 'pentagon', 'triangle', 'square']",1,A pentagon has 5 sides.
+Q0463,Logical Reasoning,Shape Reasoning,Easy,Original,Which shape has 3 sides?,"['circle', 'square', 'triangle', 'pentagon']",2,A triangle has 3 sides.
+Q0464,Logical Reasoning,Shape Reasoning,Easy,Original,Which shape has 5 sides?,"['triangle', 'square', 'circle', 'pentagon']",3,A pentagon has 5 sides.
+Q0465,Logical Reasoning,Shape Reasoning,Medium,Original,Which shape has 3 sides?,"['triangle', 'circle', 'pentagon', 'square']",0,A triangle has 3 sides.
+Q0466,Logical Reasoning,Shape Reasoning,Medium,Original,Which shape has 6 sides?,"['triangle', 'square', 'circle', 'hexagon']",3,A hexagon has 6 sides.
+Q0467,Logical Reasoning,Shape Reasoning,Medium,Original,Which shape has 4 sides?,"['square', 'triangle', 'circle', 'pentagon']",0,A square has 4 sides.
+Q0468,Logical Reasoning,Shape Reasoning,Hard,Original,Which shape has 6 sides?,"['circle', 'hexagon', 'triangle', 'square']",1,A hexagon has 6 sides.
+Q0469,Logical Reasoning,Shape Reasoning,Hard,Original,Which shape has 4 sides?,"['pentagon', 'circle', 'triangle', 'square']",3,A square has 4 sides.
+Q0470,Logical Reasoning,Shape Reasoning,Hard,Original,Which shape has 6 sides?,"['square', 'triangle', 'hexagon', 'circle']",2,A hexagon has 6 sides.
+Q0471,Logical Reasoning,Counting,Easy,Past-paper-style,What is 2 + 5?,"['8', '0', '7', '6']",2,2 + 5 = 7.
+Q0472,Logical Reasoning,Counting,Easy,Past-paper-style,What is 4 + 5?,"['9', '10', '8', '0']",0,4 + 5 = 9.
+Q0473,Logical Reasoning,Counting,Easy,Past-paper-style,What is 6 + 5?,"['1', '10', '11', '12']",2,6 + 5 = 11.
+Q0474,Logical Reasoning,Counting,Easy,Past-paper-style,What is 8 + 5?,"['14', '12', '3', '13']",3,8 + 5 = 13.
+Q0475,Logical Reasoning,Counting,Medium,Past-paper-style,What is 10 + 5?,"['16', '14', '15', '5']",2,10 + 5 = 15.
+Q0476,Logical Reasoning,Counting,Medium,Past-paper-style,What is 4 + 5?,"['0', '8', '9', '10']",2,4 + 5 = 9.
+Q0477,Logical Reasoning,Counting,Medium,Past-paper-style,What is 6 + 5?,"['10', '1', '12', '11']",3,6 + 5 = 11.
+Q0478,Logical Reasoning,Counting,Hard,Past-paper-style,What is 8 + 5?,"['12', '14', '3', '13']",3,8 + 5 = 13.
+Q0479,Logical Reasoning,Counting,Hard,Past-paper-style,What is 10 + 5?,"['5', '15', '16', '14']",1,10 + 5 = 15.
+Q0480,Logical Reasoning,Counting,Hard,Past-paper-style,What is 3 + 5?,"['9', '0', '7', '8']",3,3 + 5 = 8.
+Q0481,Logical Reasoning,Sequence,Easy,Original,What day comes after Monday?,"['Monday', 'Thursday', 'Tuesday', 'Wednesday']",2,Tuesday comes after Monday.
+Q0482,Logical Reasoning,Sequence,Easy,Original,What day comes after Wednesday?,"['Monday', 'Tuesday', 'Wednesday', 'Thursday']",3,Thursday comes after Wednesday.
+Q0483,Logical Reasoning,Sequence,Easy,Original,What day comes after Friday?,"['Saturday', 'Monday', 'Wednesday', 'Tuesday']",0,Saturday comes after Friday.
+Q0484,Logical Reasoning,Sequence,Easy,Original,What day comes after Tuesday?,"['Thursday', 'Wednesday', 'Tuesday', 'Monday']",1,Wednesday comes after Tuesday.
+Q0485,Logical Reasoning,Sequence,Medium,Original,What day comes after Thursday?,"['Tuesday', 'Wednesday', 'Friday', 'Monday']",2,Friday comes after Thursday.
+Q0486,Logical Reasoning,Sequence,Medium,Original,What day comes after Tuesday?,"['Monday', 'Wednesday', 'Tuesday', 'Thursday']",1,Wednesday comes after Tuesday.
+Q0487,Logical Reasoning,Sequence,Medium,Original,What day comes after Thursday?,"['Friday', 'Monday', 'Tuesday', 'Wednesday']",0,Friday comes after Thursday.
+Q0488,Logical Reasoning,Sequence,Hard,Original,What day comes after Monday?,"['Monday', 'Wednesday', 'Tuesday', 'Thursday']",2,Tuesday comes after Monday.
+Q0489,Logical Reasoning,Sequence,Hard,Original,What day comes after Wednesday?,"['Tuesday', 'Thursday', 'Monday', 'Wednesday']",1,Thursday comes after Wednesday.
+Q0490,Logical Reasoning,Sequence,Hard,Original,What day comes after Friday?,"['Monday', 'Saturday', 'Tuesday', 'Wednesday']",1,Saturday comes after Friday.
+Q0491,Logical Reasoning,Simple Logic,Easy,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Sam', 'Tom', 'They are the same height', 'Ben']",1,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0492,Logical Reasoning,Simple Logic,Easy,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'They are the same height', 'Sam', 'Ben']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0493,Logical Reasoning,Simple Logic,Easy,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'They are the same height', 'Sam', 'Ben']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0494,Logical Reasoning,Simple Logic,Easy,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'Ben', 'Sam', 'They are the same height']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0495,Logical Reasoning,Simple Logic,Medium,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Sam', 'Ben', 'Tom', 'They are the same height']",2,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0496,Logical Reasoning,Simple Logic,Medium,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['They are the same height', 'Ben', 'Sam', 'Tom']",3,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0497,Logical Reasoning,Simple Logic,Medium,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'They are the same height', 'Sam', 'Ben']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0498,Logical Reasoning,Simple Logic,Hard,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'They are the same height', 'Ben', 'Sam']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0499,Logical Reasoning,Simple Logic,Hard,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Tom', 'Ben', 'They are the same height', 'Sam']",0,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."
+Q0500,Logical Reasoning,Simple Logic,Hard,Past-paper-style,Sam is taller than Ben. Ben is taller than Tom. Who is shortest?,"['Sam', 'Tom', 'They are the same height', 'Ben']",1,"Sam is taller than Ben, and Ben is taller than Tom, so Tom is shortest."

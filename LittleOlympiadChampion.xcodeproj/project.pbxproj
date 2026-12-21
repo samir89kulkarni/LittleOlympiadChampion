@@ -1,0 +1,119 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* QuestionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* QuestionRepository.swift */; };
+		A10000000000000000000002 /* JSONQuestionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* JSONQuestionRepository.swift */; };
+		A10000000000000000000003 /* ProgressRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* ProgressRepository.swift */; };
+		A10000000000000000000004 /* UserDefaultsProgressRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* UserDefaultsProgressRepository.swift */; };
+		A10000000000000000000005 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* AppDependencies.swift */; };
+
+    C300000000000000000000C8 /* LittleOlympiadChampionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30000000000000000000064; };
+    C300000000000000000000C9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30000000000000000000065; };
+    C300000000000000000000CA /* Subject.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30000000000000000000066; };
+    C300000000000000000000CB /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30000000000000000000067; };
+    C300000000000000000000CD /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30000000000000000000069; };
+    C300000000000000000000CE /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3000000000000000000006A; };
+    C300000000000000000000CF /* MockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3000000000000000000006B; };
+    C300000000000000000000D0 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3000000000000000000006C; };
+    C300000000000000000000D1 /* ProgressScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3000000000000000000006D; };
+    C300000000000000000000D2 /* question-bank.json in Resources */ = {isa = PBXBuildFile; fileRef = C3000000000000000000006E; };
+		A10000000000000000000001 /* QuestionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* QuestionRepository.swift */; };
+		A10000000000000000000002 /* JSONQuestionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* JSONQuestionRepository.swift */; };
+		A10000000000000000000003 /* ProgressRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* ProgressRepository.swift */; };
+		A10000000000000000000004 /* UserDefaultsProgressRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* UserDefaultsProgressRepository.swift */; };
+		A10000000000000000000005 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* AppDependencies.swift */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* QuestionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuestionRepository.swift"; sourceTree = "<group>"; };
+		B10000000000000000000002 /* JSONQuestionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JSONQuestionRepository.swift"; sourceTree = "<group>"; };
+		B10000000000000000000003 /* ProgressRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressRepository.swift"; sourceTree = "<group>"; };
+		B10000000000000000000004 /* UserDefaultsProgressRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserDefaultsProgressRepository.swift"; sourceTree = "<group>"; };
+		B10000000000000000000005 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDependencies.swift"; sourceTree = "<group>"; };
+
+    C30000000000000000000064 /* LittleOlympiadChampionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LittleOlympiadChampionApp.swift"; sourceTree = "<group>"; };
+    C30000000000000000000065 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+    C30000000000000000000066 /* Subject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Subject.swift"; sourceTree = "<group>"; };
+    C30000000000000000000067 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Question.swift"; sourceTree = "<group>"; };
+    C30000000000000000000069 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+    C3000000000000000000006A /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PracticeView.swift"; sourceTree = "<group>"; };
+    C3000000000000000000006B /* MockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MockView.swift"; sourceTree = "<group>"; };
+    C3000000000000000000006C /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuizView.swift"; sourceTree = "<group>"; };
+    C3000000000000000000006D /* ProgressScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressScreen.swift"; sourceTree = "<group>"; };
+    C3000000000000000000006E /* question-bank.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "question-bank.json"; sourceTree = "<group>"; };
+    C3000000000000000000000E /* LittleOlympiadChampion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LittleOlympiadChampion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000001 /* QuestionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* JSONQuestionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONQuestionRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* ProgressRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* UserDefaultsProgressRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsProgressRepository.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+    C30000000000000000000011 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+    C30000000000000000000004 = {isa = PBXGroup; children = (C30000000000000000000064, C30000000000000000000065,); path = App; sourceTree = "<group>"; };
+    C30000000000000000000005 = {isa = PBXGroup; children = (C30000000000000000000066, C30000000000000000000067,); path = Models; sourceTree = "<group>"; };
+    C30000000000000000000006 = {isa = PBXGroup; children = (B10000000000000000000002,); path = Data; sourceTree = "<group>"; };
+    C30000000000000000000008 = {isa = PBXGroup; children = (C30000000000000000000069,); path = Home; sourceTree = "<group>"; };
+    C30000000000000000000009 = {isa = PBXGroup; children = (C3000000000000000000006A, C3000000000000000000006B,); path = Practice; sourceTree = "<group>"; };
+    C3000000000000000000000A = {isa = PBXGroup; children = (C3000000000000000000006C,); path = Quiz; sourceTree = "<group>"; };
+    C3000000000000000000000B = {isa = PBXGroup; children = (C3000000000000000000006D,); path = Progress; sourceTree = "<group>"; };
+    C30000000000000000000007 = {isa = PBXGroup; children = (C30000000000000000000008, C30000000000000000000009, C3000000000000000000000A, C3000000000000000000000B,); path = Views; sourceTree = "<group>"; };
+    C3000000000000000000000C = {isa = PBXGroup; children = (C3000000000000000000006E,); path = Questions; sourceTree = "<group>"; };
+    C3000000000000000000000D = {isa = PBXGroup; children = (C3000000000000000000000E,); name = Products; sourceTree = BUILT_PRODUCTS_DIR; };
+    C30000000000000000000003 = {isa = PBXGroup; children = (C30000000000000000000004, C30000000000000000000005, C30000000000000000000006, C30000000000000000000007, C3000000000000000000000C, C3000000000000000000000D, D10000000000000000000001, D10000000000000000000002,); sourceTree = "<group>"; };
+		D10000000000000000000001 = {isa = PBXGroup; children = (B10000000000000000000001, B10000000000000000000003,); path = Protocols; sourceTree = "<group>"; };
+		D10000000000000000000002 = {isa = PBXGroup; children = (B10000000000000000000004, B10000000000000000000005,); path = Services; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+    C30000000000000000000002 /* LittleOlympiadChampion */ = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = C30000000000000000000013;
+      buildPhases = (C3000000000000000000000F, C30000000000000000000011, C30000000000000000000010,);
+      buildRules = ();
+      dependencies = ();
+      name = LittleOlympiadChampion;
+      productName = LittleOlympiadChampion;
+      productReference = C3000000000000000000000E;
+      productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+    C30000000000000000000001 = {
+      isa = PBXProject;
+      attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {C30000000000000000000002 = {CreatedOnToolsVersion = 16.0; }; }; };
+      buildConfigurationList = C30000000000000000000012;
+      compatibilityVersion = "Xcode 14.0";
+      developmentRegion = en;
+      hasScannedForEncodings = 0;
+      knownRegions = (en, Base,);
+      mainGroup = C30000000000000000000003;
+      productRefGroup = C3000000000000000000000D;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (C30000000000000000000002,);
+    };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+    C30000000000000000000010 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (C300000000000000000000D2,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+    C3000000000000000000000F = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C300000000000000000000C8, C300000000000000000000C9, C300000000000000000000CA, C300000000000000000000CB, C300000000000000000000CD, C300000000000000000000CE, C300000000000000000000CF, C300000000000000000000D0, C300000000000000000000D1, A10000000000000000000001 /* QuestionRepository.swift in Sources */, A10000000000000000000002 /* JSONQuestionRepository.swift in Sources */, A10000000000000000000003 /* ProgressRepository.swift in Sources */, A10000000000000000000004 /* UserDefaultsProgressRepository.swift in Sources */, A10000000000000000000005 /* AppDependencies.swift in Sources */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+    C30000000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+    C30000000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+    C30000000000000000000016 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Little Olympiad Champion"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.LittleOlympiadChampion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+    C30000000000000000000017 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Little Olympiad Champion"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; PRODUCT_BUNDLE_IDENTIFIER = com.example.LittleOlympiadChampion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+    C30000000000000000000012 = {isa = XCConfigurationList; buildConfigurations = (C30000000000000000000014, C30000000000000000000015,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    C30000000000000000000013 = {isa = XCConfigurationList; buildConfigurations = (C30000000000000000000016, C30000000000000000000017,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+ };
+ rootObject = C30000000000000000000001;
+}
