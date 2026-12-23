@@ -24,6 +24,39 @@ struct UserDefaultsProgressRepository: ProgressRepository {
                       correct: defaults.integer(forKey: key(subject, topic, "correct")))
     }
 
+    func allTopicProgress() -> [TopicProgress] {
+        let prefix = "topicProgress."
+        var topics: [String: (subject: String, topic: String)] = [:]
+
+        for storedKey in defaults.dictionaryRepresentation().keys {
+            guard storedKey.hasPrefix(prefix) else { continue }
+            let remainder = String(storedKey.dropFirst(prefix.count))
+            let payload: String
+            if remainder.hasSuffix(".answered") {
+                payload = String(remainder.dropLast(".answered".count))
+            } else if remainder.hasSuffix(".correct") {
+                payload = String(remainder.dropLast(".correct".count))
+            } else {
+                continue
+            }
+
+            guard let separator = payload.firstIndex(of: ".") else { continue }
+            let subject = String(payload[..<separator])
+            let topic = String(payload[payload.index(after: separator)...])
+            guard !subject.isEmpty && !topic.isEmpty else { continue }
+            topics["\(subject)::\(topic)"] = (subject, topic)
+        }
+
+        return topics.values
+            .sorted {
+                if $0.subject == $1.subject {
+                    return $0.topic < $1.topic
+                }
+                return $0.subject < $1.subject
+            }
+            .map { topicProgress(subject: $0.subject, topic: $0.topic) }
+    }
+
     func recordAnswer(subject: String, topic: String, isCorrect: Bool) {
         defaults.set(defaults.integer(forKey: answeredKey) + 1, forKey: answeredKey)
         if isCorrect { defaults.set(defaults.integer(forKey: correctKey) + 1, forKey: correctKey) }
